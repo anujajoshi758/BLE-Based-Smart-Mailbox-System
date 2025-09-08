@@ -1,0 +1,839 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<iarProjectConnection name="Simplicity Configurator" version="1.8">
+  <files>
+    <group name="config">
+      <group name="btconf">
+        <path>config\btconf\gatt_configuration.btconf</path>
+      </group>
+      <path>config\sl_memory_config.h</path>
+      <path>config\app_assert_config.h</path>
+      <path>config\app_log_config.h</path>
+      <path>config\sl_bluetooth_advertiser_config.h</path>
+      <path>config\sl_bluetooth_connection_config.h</path>
+      <path>config\sl_bluetooth_config.h</path>
+      <path>config\btl_interface_cfg.h</path>
+      <path>config\glib_config.h</path>
+      <path>config\sl_i2cspm_sensor_config.h</path>
+      <path>config\sl_rail_util_pti_config.h</path>
+      <path>config\sl_status_string_config.h</path>
+      <path>config\sl_power_manager_config.h</path>
+      <path>config\sl_board_control_config.h</path>
+      <path>config\psa_crypto_config.h</path>
+      <path>config\app_properties_config.h</path>
+      <path>config\sl_device_init_dcdc_config.h</path>
+      <path>config\sl_device_init_emu_config.h</path>
+      <path>config\sl_debug_swo_config.h</path>
+      <path>config\sl_mx25_flash_shutdown_usart_config.h</path>
+      <path>config\sl_rail_util_power_manager_init_config.h</path>
+      <path>config\sl_device_init_lfxo_config.h</path>
+      <path>config\sl_iostream_usart_vcom_config.h</path>
+      <path>config\sl_device_init_hfxo_config.h</path>
+      <path>config\sl_rail_util_pa_config.h</path>
+      <path>config\sl_memlcd_usart_config.h</path>
+      <path>config\dmadrv_config.h</path>
+      <path>config\emlib_core_debug_config.h</path>
+      <path>config\sl_sleeptimer_config.h</path>
+      <path>config\sl_mbedtls_config.h</path>
+      <path>config\sl_mbedtls_device_config.h</path>
+    </group>
+    <group name="autogen">
+      <group name=".slc_state">
+        <path>autogen\.slc_state\.crc_config.crc</path>
+      </group>
+      <path>autogen\sl_bluetooth.c</path>
+      <path>autogen\sl_bluetooth.h</path>
+      <path>autogen\sl_board_default_init.c</path>
+      <path>autogen\sl_application_type.h</path>
+      <path>autogen\RTE_Components.h</path>
+      <path>autogen\sl_component_catalog.h</path>
+      <path>autogen\sl_device_init_clocks.c</path>
+      <path>autogen\sl_event_handler.h</path>
+      <path>autogen\sl_event_handler.c</path>
+      <path>autogen\sl_i2cspm_init.c</path>
+      <path>autogen\sl_i2cspm_instances.h</path>
+      <path>autogen\sl_iostream_handles.h</path>
+      <path>autogen\sl_iostream_handles.c</path>
+      <path>autogen\sl_iostream_init_instances.h</path>
+      <path>autogen\sl_iostream_init_usart_instances.c</path>
+      <path>autogen\sl_iostream_init_usart_instances.h</path>
+      <path>autogen\sli_mbedtls_config_autogen.h</path>
+      <path>autogen\sli_mbedtls_config_transform_autogen.h</path>
+      <path>autogen\sl_power_manager_handler.c</path>
+      <path>autogen\sli_psa_config_autogen.h</path>
+      <path>autogen\sli_psa_builtin_config_autogen.h</path>
+      <path>autogen\linkerfile.icf</path>
+      <path>autogen\gen.properties</path>
+    </group>
+    <group name="gecko_sdk_4.3.2">
+      <group name="platform">
+        <group name="Device">
+          <group name="SiliconLabs">
+            <group name="EFR32BG13P">
+              <group name="Source">
+                <path>..\..\SDKs\gecko_sdk\platform\Device\SiliconLabs\EFR32BG13P\Source\startup_efr32bg13p.c</path>
+                <path>..\..\SDKs\gecko_sdk\platform\Device\SiliconLabs\EFR32BG13P\Source\system_efr32bg13p.c</path>
+              </group>
+              <group name="Include">
+                <path>..\..\SDKs\gecko_sdk\platform\Device\SiliconLabs\EFR32BG13P\Include\efr32bg13p632f512gm48.h</path>
+                <path>..\..\SDKs\gecko_sdk\platform\Device\SiliconLabs\EFR32BG13P\Include\efr32bg13p_acmp.h</path>
+                <path>..\..\SDKs\gecko_sdk\platform\Device\SiliconLabs\EFR32BG13P\Include\efr32bg13p_adc.h</path>
+                <path>..\..\SDKs\gecko_sdk\platform\Device\SiliconLabs\EFR32BG13P\Include\efr32bg13p_af_pins.h</path>
+                <path>..\..\SDKs\gecko_sdk\platform\Device\SiliconLabs\EFR32BG13P\Include\efr32bg13p_af_ports.h</path>
+                <path>..\..\SDKs\gecko_sdk\platform\Device\SiliconLabs\EFR32BG13P\Include\efr32bg13p_cmu.h</path>
+                <path>..\..\SDKs\gecko_sdk\platform\Device\SiliconLabs\EFR32BG13P\Include\efr32bg13p_cryotimer.h</path>
+                <path>..\..\SDKs\gecko_sdk\platform\Device\SiliconLabs\EFR32BG13P\Include\efr32bg13p_crypto.h</path>
+                <path>..\..\SDKs\gecko_sdk\platform\Device\SiliconLabs\EFR32BG13P\Include\efr32bg13p_csen.h</path>
+                <path>..\..\SDKs\gecko_sdk\platform\Device\SiliconLabs\EFR32BG13P\Include\efr32bg13p_devinfo.h</path>
+                <path>..\..\SDKs\gecko_sdk\platform\Device\SiliconLabs\EFR32BG13P\Include\efr32bg13p_dma_descriptor.h</path>
+                <path>..\..\SDKs\gecko_sdk\platform\Device\SiliconLabs\EFR32BG13P\Include\efr32bg13p_dmareq.h</path>
+                <path>..\..\SDKs\gecko_sdk\platform\Device\SiliconLabs\EFR32BG13P\Include\efr32bg13p_emu.h</path>
+                <path>..\..\SDKs\gecko_sdk\platform\Device\SiliconLabs\EFR32BG13P\Include\efr32bg13p_etm.h</path>
+                <path>..\..\SDKs\gecko_sdk\platform\Device\SiliconLabs\EFR32BG13P\Include\efr32bg13p_fpueh.h</path>
+                <path>..\..\SDKs\gecko_sdk\platform\Device\SiliconLabs\EFR32BG13P\Include\efr32bg13p_gpcrc.h</path>
+                <path>..\..\SDKs\gecko_sdk\platform\Device\SiliconLabs\EFR32BG13P\Include\efr32bg13p_gpio.h</path>
+                <path>..\..\SDKs\gecko_sdk\platform\Device\SiliconLabs\EFR32BG13P\Include\efr32bg13p_gpio_p.h</path>
+                <path>..\..\SDKs\gecko_sdk\platform\Device\SiliconLabs\EFR32BG13P\Include\efr32bg13p_i2c.h</path>
+                <path>..\..\SDKs\gecko_sdk\platform\Device\SiliconLabs\EFR32BG13P\Include\efr32bg13p_idac.h</path>
+                <path>..\..\SDKs\gecko_sdk\platform\Device\SiliconLabs\EFR32BG13P\Include\efr32bg13p_ldma.h</path>
+                <path>..\..\SDKs\gecko_sdk\platform\Device\SiliconLabs\EFR32BG13P\Include\efr32bg13p_ldma_ch.h</path>
+                <path>..\..\SDKs\gecko_sdk\platform\Device\SiliconLabs\EFR32BG13P\Include\efr32bg13p_lesense.h</path>
+                <path>..\..\SDKs\gecko_sdk\platform\Device\SiliconLabs\EFR32BG13P\Include\efr32bg13p_lesense_buf.h</path>
+                <path>..\..\SDKs\gecko_sdk\platform\Device\SiliconLabs\EFR32BG13P\Include\efr32bg13p_lesense_ch.h</path>
+                <path>..\..\SDKs\gecko_sdk\platform\Device\SiliconLabs\EFR32BG13P\Include\efr32bg13p_lesense_st.h</path>
+                <path>..\..\SDKs\gecko_sdk\platform\Device\SiliconLabs\EFR32BG13P\Include\efr32bg13p_letimer.h</path>
+                <path>..\..\SDKs\gecko_sdk\platform\Device\SiliconLabs\EFR32BG13P\Include\efr32bg13p_leuart.h</path>
+                <path>..\..\SDKs\gecko_sdk\platform\Device\SiliconLabs\EFR32BG13P\Include\efr32bg13p_msc.h</path>
+                <path>..\..\SDKs\gecko_sdk\platform\Device\SiliconLabs\EFR32BG13P\Include\efr32bg13p_pcnt.h</path>
+                <path>..\..\SDKs\gecko_sdk\platform\Device\SiliconLabs\EFR32BG13P\Include\efr32bg13p_prs.h</path>
+                <path>..\..\SDKs\gecko_sdk\platform\Device\SiliconLabs\EFR32BG13P\Include\efr32bg13p_prs_ch.h</path>
+                <path>..\..\SDKs\gecko_sdk\platform\Device\SiliconLabs\EFR32BG13P\Include\efr32bg13p_prs_signals.h</path>
+                <path>..\..\SDKs\gecko_sdk\platform\Device\SiliconLabs\EFR32BG13P\Include\efr32bg13p_rmu.h</path>
+                <path>..\..\SDKs\gecko_sdk\platform\Device\SiliconLabs\EFR32BG13P\Include\efr32bg13p_romtable.h</path>
+                <path>..\..\SDKs\gecko_sdk\platform\Device\SiliconLabs\EFR32BG13P\Include\efr32bg13p_rtc.h</path>
+                <path>..\..\SDKs\gecko_sdk\platform\Device\SiliconLabs\EFR32BG13P\Include\efr32bg13p_rtc_comp.h</path>
+                <path>..\..\SDKs\gecko_sdk\platform\Device\SiliconLabs\EFR32BG13P\Include\efr32bg13p_rtcc.h</path>
+                <path>..\..\SDKs\gecko_sdk\platform\Device\SiliconLabs\EFR32BG13P\Include\efr32bg13p_rtcc_cc.h</path>
+                <path>..\..\SDKs\gecko_sdk\platform\Device\SiliconLabs\EFR32BG13P\Include\efr32bg13p_rtcc_ret.h</path>
+                <path>..\..\SDKs\gecko_sdk\platform\Device\SiliconLabs\EFR32BG13P\Include\efr32bg13p_smu.h</path>
+                <path>..\..\SDKs\gecko_sdk\platform\Device\SiliconLabs\EFR32BG13P\Include\efr32bg13p_timer.h</path>
+                <path>..\..\SDKs\gecko_sdk\platform\Device\SiliconLabs\EFR32BG13P\Include\efr32bg13p_timer_cc.h</path>
+                <path>..\..\SDKs\gecko_sdk\platform\Device\SiliconLabs\EFR32BG13P\Include\efr32bg13p_trng.h</path>
+                <path>..\..\SDKs\gecko_sdk\platform\Device\SiliconLabs\EFR32BG13P\Include\efr32bg13p_usart.h</path>
+                <path>..\..\SDKs\gecko_sdk\platform\Device\SiliconLabs\EFR32BG13P\Include\efr32bg13p_vdac.h</path>
+                <path>..\..\SDKs\gecko_sdk\platform\Device\SiliconLabs\EFR32BG13P\Include\efr32bg13p_vdac_opa.h</path>
+                <path>..\..\SDKs\gecko_sdk\platform\Device\SiliconLabs\EFR32BG13P\Include\efr32bg13p_wdog.h</path>
+                <path>..\..\SDKs\gecko_sdk\platform\Device\SiliconLabs\EFR32BG13P\Include\efr32bg13p_wdog_pch.h</path>
+                <path>..\..\SDKs\gecko_sdk\platform\Device\SiliconLabs\EFR32BG13P\Include\em_device.h</path>
+                <path>..\..\SDKs\gecko_sdk\platform\Device\SiliconLabs\EFR32BG13P\Include\system_efr32bg13p.h</path>
+              </group>
+            </group>
+          </group>
+        </group>
+        <group name="common">
+          <group name="inc">
+            <path>..\..\SDKs\gecko_sdk\platform\common\inc\sl_atomic.h</path>
+            <path>..\..\SDKs\gecko_sdk\platform\common\inc\sl_enum.h</path>
+            <path>..\..\SDKs\gecko_sdk\platform\common\inc\sl_assert.h</path>
+            <path>..\..\SDKs\gecko_sdk\platform\common\inc\sl_common.h</path>
+            <path>..\..\SDKs\gecko_sdk\platform\common\inc\sl_string.h</path>
+            <path>..\..\SDKs\gecko_sdk\platform\common\inc\sl_slist.h</path>
+            <path>..\..\SDKs\gecko_sdk\platform\common\inc\sl_status.h</path>
+          </group>
+          <group name="src">
+            <path>..\..\SDKs\gecko_sdk\platform\common\src\sl_assert.c</path>
+            <path>..\..\SDKs\gecko_sdk\platform\common\src\sl_string.c</path>
+            <path>..\..\SDKs\gecko_sdk\platform\common\src\sl_slist.c</path>
+            <path>..\..\SDKs\gecko_sdk\platform\common\src\sl_status.c</path>
+          </group>
+          <group name="toolchain">
+            <group name="src">
+              <path>..\..\SDKs\gecko_sdk\platform\common\toolchain\src\sl_memory.c</path>
+            </group>
+            <group name="inc">
+              <path>..\..\SDKs\gecko_sdk\platform\common\toolchain\inc\sl_memory_region.h</path>
+              <path>..\..\SDKs\gecko_sdk\platform\common\toolchain\inc\sl_memory.h</path>
+            </group>
+          </group>
+        </group>
+        <group name="bootloader">
+          <group name="app_properties">
+            <path>..\..\SDKs\gecko_sdk\platform\bootloader\app_properties\app_properties.c</path>
+          </group>
+          <group name="api">
+            <path>..\..\SDKs\gecko_sdk\platform\bootloader\api\btl_interface.c</path>
+            <path>..\..\SDKs\gecko_sdk\platform\bootloader\api\btl_interface_storage.c</path>
+            <path>..\..\SDKs\gecko_sdk\platform\bootloader\api\application_properties.h</path>
+            <path>..\..\SDKs\gecko_sdk\platform\bootloader\api\btl_errorcode.h</path>
+            <path>..\..\SDKs\gecko_sdk\platform\bootloader\api\btl_interface.h</path>
+            <path>..\..\SDKs\gecko_sdk\platform\bootloader\api\btl_interface_parser.h</path>
+            <path>..\..\SDKs\gecko_sdk\platform\bootloader\api\btl_interface_storage.h</path>
+            <path>..\..\SDKs\gecko_sdk\platform\bootloader\api\btl_reset_info.h</path>
+          </group>
+        </group>
+        <group name="CMSIS">
+          <group name="Core">
+            <group name="Include">
+              <path>..\..\SDKs\gecko_sdk\platform\CMSIS\Core\Include\cmsis_compiler.h</path>
+              <path>..\..\SDKs\gecko_sdk\platform\CMSIS\Core\Include\cmsis_version.h</path>
+              <path>..\..\SDKs\gecko_sdk\platform\CMSIS\Core\Include\tz_context.h</path>
+              <path>..\..\SDKs\gecko_sdk\platform\CMSIS\Core\Include\cmsis_iccarm.h</path>
+              <path>..\..\SDKs\gecko_sdk\platform\CMSIS\Core\Include\core_cm4.h</path>
+              <path>..\..\SDKs\gecko_sdk\platform\CMSIS\Core\Include\mpu_armv7.h</path>
+            </group>
+          </group>
+        </group>
+        <group name="driver">
+          <group name="debug">
+            <group name="src">
+              <path>..\..\SDKs\gecko_sdk\platform\driver\debug\src\sl_debug_swo.c</path>
+            </group>
+            <group name="inc">
+              <path>..\..\SDKs\gecko_sdk\platform\driver\debug\inc\sl_debug_swo.h</path>
+            </group>
+          </group>
+          <group name="i2cspm">
+            <group name="src">
+              <path>..\..\SDKs\gecko_sdk\platform\driver\i2cspm\src\sl_i2cspm.c</path>
+            </group>
+            <group name="inc">
+              <path>..\..\SDKs\gecko_sdk\platform\driver\i2cspm\inc\sl_i2cspm.h</path>
+            </group>
+          </group>
+        </group>
+        <group name="service">
+          <group name="device_init">
+            <group name="inc">
+              <path>..\..\SDKs\gecko_sdk\platform\service\device_init\inc\sl_device_init_clocks.h</path>
+              <path>..\..\SDKs\gecko_sdk\platform\service\device_init\inc\sl_device_init_dcdc.h</path>
+              <path>..\..\SDKs\gecko_sdk\platform\service\device_init\inc\sl_device_init_emu.h</path>
+              <path>..\..\SDKs\gecko_sdk\platform\service\device_init\inc\sl_device_init_hfxo.h</path>
+              <path>..\..\SDKs\gecko_sdk\platform\service\device_init\inc\sl_device_init_lfxo.h</path>
+              <path>..\..\SDKs\gecko_sdk\platform\service\device_init\inc\sl_device_init_nvic.h</path>
+            </group>
+            <group name="src">
+              <path>..\..\SDKs\gecko_sdk\platform\service\device_init\src\sl_device_init_dcdc_s1.c</path>
+              <path>..\..\SDKs\gecko_sdk\platform\service\device_init\src\sl_device_init_emu_s1.c</path>
+              <path>..\..\SDKs\gecko_sdk\platform\service\device_init\src\sl_device_init_hfxo_s1.c</path>
+              <path>..\..\SDKs\gecko_sdk\platform\service\device_init\src\sl_device_init_lfxo_s1.c</path>
+              <path>..\..\SDKs\gecko_sdk\platform\service\device_init\src\sl_device_init_nvic.c</path>
+            </group>
+          </group>
+          <group name="iostream">
+            <group name="src">
+              <path>..\..\SDKs\gecko_sdk\platform\service\iostream\src\sl_iostream.c</path>
+              <path>..\..\SDKs\gecko_sdk\platform\service\iostream\src\sl_iostream_retarget_stdio.c</path>
+              <path>..\..\SDKs\gecko_sdk\platform\service\iostream\src\sl_iostream_stdlib_config.c</path>
+              <path>..\..\SDKs\gecko_sdk\platform\service\iostream\src\sl_iostream_uart.c</path>
+              <path>..\..\SDKs\gecko_sdk\platform\service\iostream\src\sl_iostream_usart.c</path>
+            </group>
+            <group name="inc">
+              <path>..\..\SDKs\gecko_sdk\platform\service\iostream\inc\sl_iostream.h</path>
+              <path>..\..\SDKs\gecko_sdk\platform\service\iostream\inc\sl_iostream_stdlib_config.h</path>
+              <path>..\..\SDKs\gecko_sdk\platform\service\iostream\inc\sl_iostream_uart.h</path>
+              <path>..\..\SDKs\gecko_sdk\platform\service\iostream\inc\sli_iostream_uart.h</path>
+              <path>..\..\SDKs\gecko_sdk\platform\service\iostream\inc\sl_iostream_usart.h</path>
+            </group>
+          </group>
+          <group name="mpu">
+            <group name="src">
+              <path>..\..\SDKs\gecko_sdk\platform\service\mpu\src\sl_mpu.c</path>
+            </group>
+            <group name="inc">
+              <path>..\..\SDKs\gecko_sdk\platform\service\mpu\inc\sl_mpu.h</path>
+            </group>
+          </group>
+          <group name="power_manager">
+            <group name="src">
+              <path>..\..\SDKs\gecko_sdk\platform\service\power_manager\src\sl_power_manager.c</path>
+              <path>..\..\SDKs\gecko_sdk\platform\service\power_manager\src\sl_power_manager_debug.c</path>
+              <path>..\..\SDKs\gecko_sdk\platform\service\power_manager\src\sl_power_manager_hal_s0_s1.c</path>
+              <path>..\..\SDKs\gecko_sdk\platform\service\power_manager\src\sli_power_manager_private.h</path>
+            </group>
+            <group name="inc">
+              <path>..\..\SDKs\gecko_sdk\platform\service\power_manager\inc\sl_power_manager.h</path>
+              <path>..\..\SDKs\gecko_sdk\platform\service\power_manager\inc\sl_power_manager_debug.h</path>
+              <path>..\..\SDKs\gecko_sdk\platform\service\power_manager\inc\sli_power_manager.h</path>
+            </group>
+          </group>
+          <group name="system">
+            <group name="src">
+              <path>..\..\SDKs\gecko_sdk\platform\service\system\src\sl_system_init.c</path>
+              <path>..\..\SDKs\gecko_sdk\platform\service\system\src\sl_system_process_action.c</path>
+            </group>
+            <group name="inc">
+              <path>..\..\SDKs\gecko_sdk\platform\service\system\inc\sl_system_init.h</path>
+              <path>..\..\SDKs\gecko_sdk\platform\service\system\inc\sl_system_process_action.h</path>
+            </group>
+          </group>
+          <group name="sleeptimer">
+            <group name="src">
+              <path>..\..\SDKs\gecko_sdk\platform\service\sleeptimer\src\sl_sleeptimer.c</path>
+              <path>..\..\SDKs\gecko_sdk\platform\service\sleeptimer\src\sl_sleeptimer_hal_rtcc.c</path>
+              <path>..\..\SDKs\gecko_sdk\platform\service\sleeptimer\src\sl_sleeptimer_hal_prortc.c</path>
+              <path>..\..\SDKs\gecko_sdk\platform\service\sleeptimer\src\sl_sleeptimer_hal_timer.c</path>
+              <path>..\..\SDKs\gecko_sdk\platform\service\sleeptimer\src\sli_sleeptimer_hal.h</path>
+            </group>
+            <group name="inc">
+              <path>..\..\SDKs\gecko_sdk\platform\service\sleeptimer\inc\sl_sleeptimer.h</path>
+              <path>..\..\SDKs\gecko_sdk\platform\service\sleeptimer\inc\sli_sleeptimer.h</path>
+            </group>
+          </group>
+          <group name="udelay">
+            <group name="src">
+              <path>..\..\SDKs\gecko_sdk\platform\service\udelay\src\sl_udelay.c</path>
+              <path>..\..\SDKs\gecko_sdk\platform\service\udelay\src\sl_udelay_armv6m_iar.s</path>
+            </group>
+            <group name="inc">
+              <path>..\..\SDKs\gecko_sdk\platform\service\udelay\inc\sl_udelay.h</path>
+            </group>
+          </group>
+        </group>
+        <group name="emdrv">
+          <group name="dmadrv">
+            <group name="src">
+              <path>..\..\SDKs\gecko_sdk\platform\emdrv\dmadrv\src\dmadrv.c</path>
+            </group>
+            <group name="inc">
+              <path>..\..\SDKs\gecko_sdk\platform\emdrv\dmadrv\inc\dmadrv.h</path>
+            </group>
+          </group>
+          <group name="common">
+            <group name="inc">
+              <path>..\..\SDKs\gecko_sdk\platform\emdrv\common\inc\ecode.h</path>
+            </group>
+          </group>
+        </group>
+        <group name="middleware">
+          <group name="glib">
+            <group name="dmd">
+              <group name="display">
+                <path>..\..\SDKs\gecko_sdk\platform\middleware\glib\dmd\display\dmd_memlcd.c</path>
+              </group>
+              <path>..\..\SDKs\gecko_sdk\platform\middleware\glib\dmd\dmd.h</path>
+            </group>
+            <group name="glib">
+              <path>..\..\SDKs\gecko_sdk\platform\middleware\glib\glib\bmp.c</path>
+              <path>..\..\SDKs\gecko_sdk\platform\middleware\glib\glib\glib.c</path>
+              <path>..\..\SDKs\gecko_sdk\platform\middleware\glib\glib\glib_bitmap.c</path>
+              <path>..\..\SDKs\gecko_sdk\platform\middleware\glib\glib\glib_circle.c</path>
+              <path>..\..\SDKs\gecko_sdk\platform\middleware\glib\glib\glib_line.c</path>
+              <path>..\..\SDKs\gecko_sdk\platform\middleware\glib\glib\glib_polygon.c</path>
+              <path>..\..\SDKs\gecko_sdk\platform\middleware\glib\glib\glib_rectangle.c</path>
+              <path>..\..\SDKs\gecko_sdk\platform\middleware\glib\glib\glib_string.c</path>
+              <path>..\..\SDKs\gecko_sdk\platform\middleware\glib\glib\bmp.h</path>
+              <path>..\..\SDKs\gecko_sdk\platform\middleware\glib\glib\glib.h</path>
+              <path>..\..\SDKs\gecko_sdk\platform\middleware\glib\glib\glib_color.h</path>
+            </group>
+            <group name="fonts">
+              <path>..\..\SDKs\gecko_sdk\platform\middleware\glib\fonts\glib_font_narrow_6x8.c</path>
+              <path>..\..\SDKs\gecko_sdk\platform\middleware\glib\fonts\glib_font_normal_8x8.c</path>
+              <path>..\..\SDKs\gecko_sdk\platform\middleware\glib\fonts\glib_font_number_16x20.c</path>
+            </group>
+            <path>..\..\SDKs\gecko_sdk\platform\middleware\glib\em_types.h</path>
+            <path>..\..\SDKs\gecko_sdk\platform\middleware\glib\bmp_conf.h</path>
+            <path>..\..\SDKs\gecko_sdk\platform\middleware\glib\bpmfont.h</path>
+          </group>
+        </group>
+        <group name="emlib">
+          <group name="inc">
+            <path>..\..\SDKs\gecko_sdk\platform\emlib\inc\em_chip.h</path>
+            <path>..\..\SDKs\gecko_sdk\platform\emlib\inc\em_cmu.h</path>
+            <path>..\..\SDKs\gecko_sdk\platform\emlib\inc\em_cmu_compat.h</path>
+            <path>..\..\SDKs\gecko_sdk\platform\emlib\inc\sli_em_cmu.h</path>
+            <path>..\..\SDKs\gecko_sdk\platform\emlib\inc\em_assert.h</path>
+            <path>..\..\SDKs\gecko_sdk\platform\emlib\inc\em_bus.h</path>
+            <path>..\..\SDKs\gecko_sdk\platform\emlib\inc\em_common.h</path>
+            <path>..\..\SDKs\gecko_sdk\platform\emlib\inc\em_ramfunc.h</path>
+            <path>..\..\SDKs\gecko_sdk\platform\emlib\inc\em_version.h</path>
+            <path>..\..\SDKs\gecko_sdk\platform\emlib\inc\em_core.h</path>
+            <path>..\..\SDKs\gecko_sdk\platform\emlib\inc\em_core_generic.h</path>
+            <path>..\..\SDKs\gecko_sdk\platform\emlib\inc\em_crypto.h</path>
+            <path>..\..\SDKs\gecko_sdk\platform\emlib\inc\em_crypto_compat.h</path>
+            <path>..\..\SDKs\gecko_sdk\platform\emlib\inc\em_emu.h</path>
+            <path>..\..\SDKs\gecko_sdk\platform\emlib\inc\em_gpio.h</path>
+            <path>..\..\SDKs\gecko_sdk\platform\emlib\inc\em_i2c.h</path>
+            <path>..\..\SDKs\gecko_sdk\platform\emlib\inc\em_ldma.h</path>
+            <path>..\..\SDKs\gecko_sdk\platform\emlib\inc\em_letimer.h</path>
+            <path>..\..\SDKs\gecko_sdk\platform\emlib\inc\em_msc.h</path>
+            <path>..\..\SDKs\gecko_sdk\platform\emlib\inc\em_msc_compat.h</path>
+            <path>..\..\SDKs\gecko_sdk\platform\emlib\inc\em_prs.h</path>
+            <path>..\..\SDKs\gecko_sdk\platform\emlib\inc\em_rtcc.h</path>
+            <path>..\..\SDKs\gecko_sdk\platform\emlib\inc\em_system.h</path>
+            <path>..\..\SDKs\gecko_sdk\platform\emlib\inc\em_system_generic.h</path>
+            <path>..\..\SDKs\gecko_sdk\platform\emlib\inc\em_timer.h</path>
+            <path>..\..\SDKs\gecko_sdk\platform\emlib\inc\em_usart.h</path>
+          </group>
+          <group name="src">
+            <path>..\..\SDKs\gecko_sdk\platform\emlib\src\em_cmu.c</path>
+            <path>..\..\SDKs\gecko_sdk\platform\emlib\src\em_core.c</path>
+            <path>..\..\SDKs\gecko_sdk\platform\emlib\src\em_crypto.c</path>
+            <path>..\..\SDKs\gecko_sdk\platform\emlib\src\em_emu.c</path>
+            <path>..\..\SDKs\gecko_sdk\platform\emlib\src\em_gpio.c</path>
+            <path>..\..\SDKs\gecko_sdk\platform\emlib\src\em_i2c.c</path>
+            <path>..\..\SDKs\gecko_sdk\platform\emlib\src\em_ldma.c</path>
+            <path>..\..\SDKs\gecko_sdk\platform\emlib\src\em_letimer.c</path>
+            <path>..\..\SDKs\gecko_sdk\platform\emlib\src\em_msc.c</path>
+            <path>..\..\SDKs\gecko_sdk\platform\emlib\src\em_prs.c</path>
+            <path>..\..\SDKs\gecko_sdk\platform\emlib\src\em_rtcc.c</path>
+            <path>..\..\SDKs\gecko_sdk\platform\emlib\src\em_system.c</path>
+            <path>..\..\SDKs\gecko_sdk\platform\emlib\src\em_timer.c</path>
+            <path>..\..\SDKs\gecko_sdk\platform\emlib\src\em_usart.c</path>
+          </group>
+        </group>
+        <group name="security">
+          <group name="sl_component">
+            <group name="sl_mbedtls_support">
+              <group name="config">
+                <path>..\..\SDKs\gecko_sdk\platform\security\sl_component\sl_mbedtls_support\config\sli_mbedtls_acceleration.h</path>
+                <path>..\..\SDKs\gecko_sdk\platform\security\sl_component\sl_mbedtls_support\config\sli_mbedtls_omnipresent.h</path>
+                <path>..\..\SDKs\gecko_sdk\platform\security\sl_component\sl_mbedtls_support\config\sli_psa_acceleration.h</path>
+              </group>
+              <group name="src">
+                <path>..\..\SDKs\gecko_sdk\platform\security\sl_component\sl_mbedtls_support\src\sl_entropy_hardware.c</path>
+                <path>..\..\SDKs\gecko_sdk\platform\security\sl_component\sl_mbedtls_support\src\sl_mbedtls.c</path>
+                <path>..\..\SDKs\gecko_sdk\platform\security\sl_component\sl_mbedtls_support\src\crypto_aes.c</path>
+                <path>..\..\SDKs\gecko_sdk\platform\security\sl_component\sl_mbedtls_support\src\crypto_ecp.c</path>
+                <path>..\..\SDKs\gecko_sdk\platform\security\sl_component\sl_mbedtls_support\src\mbedtls_cmac.c</path>
+                <path>..\..\SDKs\gecko_sdk\platform\security\sl_component\sl_mbedtls_support\src\mbedtls_sha.c</path>
+              </group>
+              <group name="inc">
+                <path>..\..\SDKs\gecko_sdk\platform\security\sl_component\sl_mbedtls_support\inc\sl_mbedtls.h</path>
+                <path>..\..\SDKs\gecko_sdk\platform\security\sl_component\sl_mbedtls_support\inc\aes_alt.h</path>
+                <path>..\..\SDKs\gecko_sdk\platform\security\sl_component\sl_mbedtls_support\inc\ccm_alt.h</path>
+                <path>..\..\SDKs\gecko_sdk\platform\security\sl_component\sl_mbedtls_support\inc\cmac_alt.h</path>
+                <path>..\..\SDKs\gecko_sdk\platform\security\sl_component\sl_mbedtls_support\inc\sha1_alt.h</path>
+                <path>..\..\SDKs\gecko_sdk\platform\security\sl_component\sl_mbedtls_support\inc\sha256_alt.h</path>
+                <path>..\..\SDKs\gecko_sdk\platform\security\sl_component\sl_mbedtls_support\inc\sha512_alt.h</path>
+                <path>..\..\SDKs\gecko_sdk\platform\security\sl_component\sl_mbedtls_support\inc\gcm_alt.h</path>
+                <path>..\..\SDKs\gecko_sdk\platform\security\sl_component\sl_mbedtls_support\inc\sl_psa_values.h</path>
+              </group>
+            </group>
+            <group name="sl_psa_driver">
+              <group name="src">
+                <path>..\..\SDKs\gecko_sdk\platform\security\sl_component\sl_psa_driver\src\sli_psa_trng.c</path>
+                <path>..\..\SDKs\gecko_sdk\platform\security\sl_component\sl_psa_driver\src\sli_crypto_trng_driver.c</path>
+                <path>..\..\SDKs\gecko_sdk\platform\security\sl_component\sl_psa_driver\src\sli_psa_driver_init.c</path>
+                <path>..\..\SDKs\gecko_sdk\platform\security\sl_component\sl_psa_driver\src\sli_psa_driver_common.c</path>
+                <path>..\..\SDKs\gecko_sdk\platform\security\sl_component\sl_psa_driver\src\sli_se_version_dependencies.c</path>
+                <path>..\..\SDKs\gecko_sdk\platform\security\sl_component\sl_psa_driver\src\crypto_management.c</path>
+                <path>..\..\SDKs\gecko_sdk\platform\security\sl_component\sl_psa_driver\src\sli_crypto_transparent_driver_cipher.c</path>
+                <path>..\..\SDKs\gecko_sdk\platform\security\sl_component\sl_psa_driver\src\sli_crypto_transparent_driver_hash.c</path>
+                <path>..\..\SDKs\gecko_sdk\platform\security\sl_component\sl_psa_driver\src\sli_crypto_transparent_driver_mac.c</path>
+                <path>..\..\SDKs\gecko_sdk\platform\security\sl_component\sl_psa_driver\src\sli_crypto_transparent_driver_aead.c</path>
+              </group>
+              <group name="inc">
+                <path>..\..\SDKs\gecko_sdk\platform\security\sl_component\sl_psa_driver\inc\sli_crypto_trng_driver.h</path>
+                <path>..\..\SDKs\gecko_sdk\platform\security\sl_component\sl_psa_driver\inc\sli_psa_driver_common.h</path>
+                <path>..\..\SDKs\gecko_sdk\platform\security\sl_component\sl_psa_driver\inc\sli_psa_driver_features.h</path>
+                <path>..\..\SDKs\gecko_sdk\platform\security\sl_component\sl_psa_driver\inc\sli_se_version_dependencies.h</path>
+                <path>..\..\SDKs\gecko_sdk\platform\security\sl_component\sl_psa_driver\inc\crypto_management.h</path>
+                <path>..\..\SDKs\gecko_sdk\platform\security\sl_component\sl_psa_driver\inc\sli_crypto_transparent_functions.h</path>
+                <path>..\..\SDKs\gecko_sdk\platform\security\sl_component\sl_psa_driver\inc\sli_crypto_transparent_types.h</path>
+              </group>
+            </group>
+            <group name="sl_protocol_crypto">
+              <group name="src">
+                <path>..\..\SDKs\gecko_sdk\platform\security\sl_component\sl_protocol_crypto\src\sli_protocol_crypto_crypto.c</path>
+                <path>..\..\SDKs\gecko_sdk\platform\security\sl_component\sl_protocol_crypto\src\sli_protocol_crypto.h</path>
+              </group>
+            </group>
+          </group>
+        </group>
+        <group name="radio">
+          <group name="rail_lib">
+            <group name="common">
+              <path>..\..\SDKs\gecko_sdk\platform\radio\rail_lib\common\rail.h</path>
+              <path>..\..\SDKs\gecko_sdk\platform\radio\rail_lib\common\rail_mfm.h</path>
+              <path>..\..\SDKs\gecko_sdk\platform\radio\rail_lib\common\rail_assert_error_codes.h</path>
+              <path>..\..\SDKs\gecko_sdk\platform\radio\rail_lib\common\rail_types.h</path>
+              <path>..\..\SDKs\gecko_sdk\platform\radio\rail_lib\common\rail_features.h</path>
+            </group>
+            <group name="protocol">
+              <group name="ble">
+                <path>..\..\SDKs\gecko_sdk\platform\radio\rail_lib\protocol\ble\rail_ble.h</path>
+              </group>
+              <group name="ieee802154">
+                <path>..\..\SDKs\gecko_sdk\platform\radio\rail_lib\protocol\ieee802154\rail_ieee802154.h</path>
+              </group>
+              <group name="wmbus">
+                <path>..\..\SDKs\gecko_sdk\platform\radio\rail_lib\protocol\wmbus\rail_wmbus.h</path>
+              </group>
+              <group name="zwave">
+                <path>..\..\SDKs\gecko_sdk\platform\radio\rail_lib\protocol\zwave\rail_zwave.h</path>
+              </group>
+              <group name="sidewalk">
+                <path>..\..\SDKs\gecko_sdk\platform\radio\rail_lib\protocol\sidewalk\rail_sidewalk.h</path>
+              </group>
+            </group>
+            <group name="chip">
+              <group name="efr32">
+                <group name="efr32xg1x">
+                  <path>..\..\SDKs\gecko_sdk\platform\radio\rail_lib\chip\efr32\efr32xg1x\rail_chip_specific.h</path>
+                </group>
+              </group>
+            </group>
+            <group name="plugin">
+              <group name="pa-conversions">
+                <group name="efr32xg1x">
+                  <path>..\..\SDKs\gecko_sdk\platform\radio\rail_lib\plugin\pa-conversions\efr32xg1x\sl_rail_util_pa_curves.h</path>
+                </group>
+                <path>..\..\SDKs\gecko_sdk\platform\radio\rail_lib\plugin\pa-conversions\pa_conversions_efr32.c</path>
+                <path>..\..\SDKs\gecko_sdk\platform\radio\rail_lib\plugin\pa-conversions\pa_curves_efr32.c</path>
+                <path>..\..\SDKs\gecko_sdk\platform\radio\rail_lib\plugin\pa-conversions\pa_conversions_efr32.h</path>
+                <path>..\..\SDKs\gecko_sdk\platform\radio\rail_lib\plugin\pa-conversions\pa_curve_types_efr32.h</path>
+                <path>..\..\SDKs\gecko_sdk\platform\radio\rail_lib\plugin\pa-conversions\pa_curves_efr32.h</path>
+              </group>
+              <group name="rail_util_power_manager_init">
+                <path>..\..\SDKs\gecko_sdk\platform\radio\rail_lib\plugin\rail_util_power_manager_init\sl_rail_util_power_manager_init.c</path>
+                <path>..\..\SDKs\gecko_sdk\platform\radio\rail_lib\plugin\rail_util_power_manager_init\sl_rail_util_power_manager_init.h</path>
+              </group>
+              <group name="rail_util_pti">
+                <path>..\..\SDKs\gecko_sdk\platform\radio\rail_lib\plugin\rail_util_pti\sl_rail_util_pti.c</path>
+                <path>..\..\SDKs\gecko_sdk\platform\radio\rail_lib\plugin\rail_util_pti\sl_rail_util_pti.h</path>
+              </group>
+            </group>
+            <group name="autogen">
+              <group name="librail_release">
+                <path>..\..\SDKs\gecko_sdk\platform\radio\rail_lib\autogen\librail_release\librail_efr32xg13_iar_release.a</path>
+              </group>
+            </group>
+          </group>
+        </group>
+      </group>
+      <group name="app">
+        <group name="common">
+          <group name="util">
+            <group name="app_assert">
+              <path>..\..\SDKs\gecko_sdk\app\common\util\app_assert\app_assert.h</path>
+              <path>..\..\SDKs\gecko_sdk\app\common\util\app_assert\sl_app_assert.h</path>
+            </group>
+            <group name="app_log">
+              <path>..\..\SDKs\gecko_sdk\app\common\util\app_log\app_log.c</path>
+              <path>..\..\SDKs\gecko_sdk\app\common\util\app_log\app_log.h</path>
+              <path>..\..\SDKs\gecko_sdk\app\common\util\app_log\sl_app_log.h</path>
+            </group>
+          </group>
+        </group>
+      </group>
+      <group name="protocol">
+        <group name="bluetooth">
+          <group name="src">
+            <path>..\..\SDKs\gecko_sdk\protocol\bluetooth\src\sli_bt_advertiser_config.c</path>
+            <path>..\..\SDKs\gecko_sdk\protocol\bluetooth\src\sli_bt_connection_config.c</path>
+            <path>..\..\SDKs\gecko_sdk\protocol\bluetooth\src\sli_bt_dynamic_gattdb_config.c</path>
+            <path>..\..\SDKs\gecko_sdk\protocol\bluetooth\src\sli_bt_l2cap_config.c</path>
+            <path>..\..\SDKs\gecko_sdk\protocol\bluetooth\src\sli_bt_pawr_advertiser_config.c</path>
+            <path>..\..\SDKs\gecko_sdk\protocol\bluetooth\src\sli_bt_periodic_adv_config.c</path>
+            <path>..\..\SDKs\gecko_sdk\protocol\bluetooth\src\sli_bt_periodic_advertiser_config.c</path>
+            <path>..\..\SDKs\gecko_sdk\protocol\bluetooth\src\sli_bt_sync_config.c</path>
+            <path>..\..\SDKs\gecko_sdk\protocol\bluetooth\src\sli_bt_accept_list_config.c</path>
+            <path>..\..\SDKs\gecko_sdk\protocol\bluetooth\src\sl_bt_stack_init.c</path>
+            <path>..\..\SDKs\gecko_sdk\protocol\bluetooth\src\sl_bt_mbedtls_context.c</path>
+          </group>
+          <group name="inc">
+            <path>..\..\SDKs\gecko_sdk\protocol\bluetooth\inc\sli_bt_config_defs.h</path>
+            <path>..\..\SDKs\gecko_sdk\protocol\bluetooth\inc\sli_bt_advertiser_config.h</path>
+            <path>..\..\SDKs\gecko_sdk\protocol\bluetooth\inc\sli_bt_connection_config.h</path>
+            <path>..\..\SDKs\gecko_sdk\protocol\bluetooth\inc\sli_bt_dynamic_gattdb_config.h</path>
+            <path>..\..\SDKs\gecko_sdk\protocol\bluetooth\inc\sli_bt_l2cap_config.h</path>
+            <path>..\..\SDKs\gecko_sdk\protocol\bluetooth\inc\sli_bt_pawr_advertiser_config.h</path>
+            <path>..\..\SDKs\gecko_sdk\protocol\bluetooth\inc\sli_bt_periodic_adv_config.h</path>
+            <path>..\..\SDKs\gecko_sdk\protocol\bluetooth\inc\sli_bt_periodic_advertiser_config.h</path>
+            <path>..\..\SDKs\gecko_sdk\protocol\bluetooth\inc\sli_bt_sync_config.h</path>
+            <path>..\..\SDKs\gecko_sdk\protocol\bluetooth\inc\sli_bt_accept_list_config.h</path>
+            <path>..\..\SDKs\gecko_sdk\protocol\bluetooth\inc\sli_bt_gattdb_def.h</path>
+            <path>..\..\SDKs\gecko_sdk\protocol\bluetooth\inc\sl_bt_stack_config.h</path>
+            <path>..\..\SDKs\gecko_sdk\protocol\bluetooth\inc\sl_bt_ll_config.h</path>
+            <path>..\..\SDKs\gecko_sdk\protocol\bluetooth\inc\sl_bgapi.h</path>
+            <path>..\..\SDKs\gecko_sdk\protocol\bluetooth\inc\sl_bt_api.h</path>
+            <path>..\..\SDKs\gecko_sdk\protocol\bluetooth\inc\sl_bt_api_compatibility.h</path>
+            <path>..\..\SDKs\gecko_sdk\protocol\bluetooth\inc\sl_bt_stack_init.h</path>
+            <path>..\..\SDKs\gecko_sdk\protocol\bluetooth\inc\sl_bt_types.h</path>
+            <path>..\..\SDKs\gecko_sdk\protocol\bluetooth\inc\sl_bt_mbedtls_context.h</path>
+            <path>..\..\SDKs\gecko_sdk\protocol\bluetooth\inc\sl_bt_version.h</path>
+          </group>
+          <group name="bgstack">
+            <group name="ll">
+              <group name="inc">
+                <path>..\..\SDKs\gecko_sdk\protocol\bluetooth\bgstack\ll\inc\sl_btctrl_linklayer.h</path>
+              </group>
+            </group>
+          </group>
+          <group name="api">
+            <path>..\..\SDKs\gecko_sdk\protocol\bluetooth\api\sl_bt.xapi</path>
+          </group>
+          <group name="lib">
+            <group name="EFR32XG13">
+              <group name="IAR">
+                <path>..\..\SDKs\gecko_sdk\protocol\bluetooth\lib\EFR32XG13\IAR\libbluetooth.a</path>
+                <path>..\..\SDKs\gecko_sdk\protocol\bluetooth\lib\EFR32XG13\IAR\libpsstore.a</path>
+              </group>
+            </group>
+          </group>
+        </group>
+      </group>
+      <group name="hardware">
+        <group name="board">
+          <group name="src">
+            <path>..\..\SDKs\gecko_sdk\hardware\board\src\sl_board_init.c</path>
+            <path>..\..\SDKs\gecko_sdk\hardware\board\src\sl_board_control_gpio.c</path>
+          </group>
+          <group name="inc">
+            <path>..\..\SDKs\gecko_sdk\hardware\board\inc\sl_board_control.h</path>
+            <path>..\..\SDKs\gecko_sdk\hardware\board\inc\sl_board_init.h</path>
+          </group>
+        </group>
+        <group name="driver">
+          <group name="configuration_over_swo">
+            <group name="src">
+              <path>..\..\SDKs\gecko_sdk\hardware\driver\configuration_over_swo\src\sl_cos.c</path>
+            </group>
+            <group name="inc">
+              <path>..\..\SDKs\gecko_sdk\hardware\driver\configuration_over_swo\inc\sl_cos.h</path>
+            </group>
+          </group>
+          <group name="memlcd">
+            <group name="src">
+              <group name="ls013b7dh03">
+                <path>..\..\SDKs\gecko_sdk\hardware\driver\memlcd\src\ls013b7dh03\sl_memlcd_display.h</path>
+              </group>
+              <group name="memlcd_usart">
+                <path>..\..\SDKs\gecko_sdk\hardware\driver\memlcd\src\memlcd_usart\sl_memlcd_spi.c</path>
+              </group>
+              <path>..\..\SDKs\gecko_sdk\hardware\driver\memlcd\src\sl_memlcd.c</path>
+              <path>..\..\SDKs\gecko_sdk\hardware\driver\memlcd\src\sl_memlcd_display.c</path>
+            </group>
+            <group name="inc">
+              <group name="memlcd_usart">
+                <path>..\..\SDKs\gecko_sdk\hardware\driver\memlcd\inc\memlcd_usart\sl_memlcd_spi.h</path>
+              </group>
+              <path>..\..\SDKs\gecko_sdk\hardware\driver\memlcd\inc\sl_memlcd.h</path>
+            </group>
+          </group>
+          <group name="mx25_flash_shutdown">
+            <group name="src">
+              <group name="sl_mx25_flash_shutdown_usart">
+                <path>..\..\SDKs\gecko_sdk\hardware\driver\mx25_flash_shutdown\src\sl_mx25_flash_shutdown_usart\sl_mx25_flash_shutdown.c</path>
+              </group>
+            </group>
+            <group name="inc">
+              <group name="sl_mx25_flash_shutdown_usart">
+                <path>..\..\SDKs\gecko_sdk\hardware\driver\mx25_flash_shutdown\inc\sl_mx25_flash_shutdown_usart\sl_mx25_flash_shutdown.h</path>
+              </group>
+            </group>
+          </group>
+        </group>
+      </group>
+      <group name="util">
+        <group name="third_party">
+          <group name="cmsis_dsp">
+            <group name="DSP">
+              <group name="Include">
+                <group name="dsp">
+                  <path>..\..\SDKs\gecko_sdk\util\third_party\cmsis_dsp\DSP\Include\dsp\basic_math_functions.h</path>
+                  <path>..\..\SDKs\gecko_sdk\util\third_party\cmsis_dsp\DSP\Include\dsp\basic_math_functions_f16.h</path>
+                  <path>..\..\SDKs\gecko_sdk\util\third_party\cmsis_dsp\DSP\Include\dsp\bayes_functions.h</path>
+                  <path>..\..\SDKs\gecko_sdk\util\third_party\cmsis_dsp\DSP\Include\dsp\bayes_functions_f16.h</path>
+                  <path>..\..\SDKs\gecko_sdk\util\third_party\cmsis_dsp\DSP\Include\dsp\complex_math_functions.h</path>
+                  <path>..\..\SDKs\gecko_sdk\util\third_party\cmsis_dsp\DSP\Include\dsp\complex_math_functions_f16.h</path>
+                  <path>..\..\SDKs\gecko_sdk\util\third_party\cmsis_dsp\DSP\Include\dsp\controller_functions.h</path>
+                  <path>..\..\SDKs\gecko_sdk\util\third_party\cmsis_dsp\DSP\Include\dsp\controller_functions_f16.h</path>
+                  <path>..\..\SDKs\gecko_sdk\util\third_party\cmsis_dsp\DSP\Include\dsp\distance_functions.h</path>
+                  <path>..\..\SDKs\gecko_sdk\util\third_party\cmsis_dsp\DSP\Include\dsp\distance_functions_f16.h</path>
+                  <path>..\..\SDKs\gecko_sdk\util\third_party\cmsis_dsp\DSP\Include\dsp\fast_math_functions.h</path>
+                  <path>..\..\SDKs\gecko_sdk\util\third_party\cmsis_dsp\DSP\Include\dsp\fast_math_functions_f16.h</path>
+                  <path>..\..\SDKs\gecko_sdk\util\third_party\cmsis_dsp\DSP\Include\dsp\filtering_functions.h</path>
+                  <path>..\..\SDKs\gecko_sdk\util\third_party\cmsis_dsp\DSP\Include\dsp\filtering_functions_f16.h</path>
+                  <path>..\..\SDKs\gecko_sdk\util\third_party\cmsis_dsp\DSP\Include\dsp\interpolation_functions.h</path>
+                  <path>..\..\SDKs\gecko_sdk\util\third_party\cmsis_dsp\DSP\Include\dsp\interpolation_functions_f16.h</path>
+                  <path>..\..\SDKs\gecko_sdk\util\third_party\cmsis_dsp\DSP\Include\dsp\matrix_functions.h</path>
+                  <path>..\..\SDKs\gecko_sdk\util\third_party\cmsis_dsp\DSP\Include\dsp\matrix_functions_f16.h</path>
+                  <path>..\..\SDKs\gecko_sdk\util\third_party\cmsis_dsp\DSP\Include\dsp\none.h</path>
+                  <path>..\..\SDKs\gecko_sdk\util\third_party\cmsis_dsp\DSP\Include\dsp\quaternion_math_functions.h</path>
+                  <path>..\..\SDKs\gecko_sdk\util\third_party\cmsis_dsp\DSP\Include\dsp\statistics_functions.h</path>
+                  <path>..\..\SDKs\gecko_sdk\util\third_party\cmsis_dsp\DSP\Include\dsp\statistics_functions_f16.h</path>
+                  <path>..\..\SDKs\gecko_sdk\util\third_party\cmsis_dsp\DSP\Include\dsp\support_functions.h</path>
+                  <path>..\..\SDKs\gecko_sdk\util\third_party\cmsis_dsp\DSP\Include\dsp\support_functions_f16.h</path>
+                  <path>..\..\SDKs\gecko_sdk\util\third_party\cmsis_dsp\DSP\Include\dsp\svm_defines.h</path>
+                  <path>..\..\SDKs\gecko_sdk\util\third_party\cmsis_dsp\DSP\Include\dsp\svm_functions.h</path>
+                  <path>..\..\SDKs\gecko_sdk\util\third_party\cmsis_dsp\DSP\Include\dsp\svm_functions_f16.h</path>
+                  <path>..\..\SDKs\gecko_sdk\util\third_party\cmsis_dsp\DSP\Include\dsp\transform_functions.h</path>
+                  <path>..\..\SDKs\gecko_sdk\util\third_party\cmsis_dsp\DSP\Include\dsp\transform_functions_f16.h</path>
+                  <path>..\..\SDKs\gecko_sdk\util\third_party\cmsis_dsp\DSP\Include\dsp\utils.h</path>
+                </group>
+                <path>..\..\SDKs\gecko_sdk\util\third_party\cmsis_dsp\DSP\Include\arm_common_tables.h</path>
+                <path>..\..\SDKs\gecko_sdk\util\third_party\cmsis_dsp\DSP\Include\arm_common_tables_f16.h</path>
+                <path>..\..\SDKs\gecko_sdk\util\third_party\cmsis_dsp\DSP\Include\arm_const_structs.h</path>
+                <path>..\..\SDKs\gecko_sdk\util\third_party\cmsis_dsp\DSP\Include\arm_const_structs_f16.h</path>
+                <path>..\..\SDKs\gecko_sdk\util\third_party\cmsis_dsp\DSP\Include\arm_helium_utils.h</path>
+                <path>..\..\SDKs\gecko_sdk\util\third_party\cmsis_dsp\DSP\Include\arm_math.h</path>
+                <path>..\..\SDKs\gecko_sdk\util\third_party\cmsis_dsp\DSP\Include\arm_math_f16.h</path>
+                <path>..\..\SDKs\gecko_sdk\util\third_party\cmsis_dsp\DSP\Include\arm_math_memory.h</path>
+                <path>..\..\SDKs\gecko_sdk\util\third_party\cmsis_dsp\DSP\Include\arm_math_types.h</path>
+                <path>..\..\SDKs\gecko_sdk\util\third_party\cmsis_dsp\DSP\Include\arm_math_types_f16.h</path>
+                <path>..\..\SDKs\gecko_sdk\util\third_party\cmsis_dsp\DSP\Include\arm_mve_tables.h</path>
+                <path>..\..\SDKs\gecko_sdk\util\third_party\cmsis_dsp\DSP\Include\arm_mve_tables_f16.h</path>
+                <path>..\..\SDKs\gecko_sdk\util\third_party\cmsis_dsp\DSP\Include\arm_vec_math.h</path>
+                <path>..\..\SDKs\gecko_sdk\util\third_party\cmsis_dsp\DSP\Include\arm_vec_math_f16.h</path>
+              </group>
+            </group>
+          </group>
+          <group name="mbedtls">
+            <group name="library">
+              <path>..\..\SDKs\gecko_sdk\util\third_party\mbedtls\library\aes.c</path>
+              <path>..\..\SDKs\gecko_sdk\util\third_party\mbedtls\library\cipher.c</path>
+              <path>..\..\SDKs\gecko_sdk\util\third_party\mbedtls\library\cipher_wrap.c</path>
+              <path>..\..\SDKs\gecko_sdk\util\third_party\mbedtls\library\cmac.c</path>
+              <path>..\..\SDKs\gecko_sdk\util\third_party\mbedtls\library\ecp.c</path>
+              <path>..\..\SDKs\gecko_sdk\util\third_party\mbedtls\library\ecp_curves.c</path>
+              <path>..\..\SDKs\gecko_sdk\util\third_party\mbedtls\library\ecdh.c</path>
+              <path>..\..\SDKs\gecko_sdk\util\third_party\mbedtls\library\md.c</path>
+              <path>..\..\SDKs\gecko_sdk\util\third_party\mbedtls\library\bignum.c</path>
+              <path>..\..\SDKs\gecko_sdk\util\third_party\mbedtls\library\entropy.c</path>
+              <path>..\..\SDKs\gecko_sdk\util\third_party\mbedtls\library\entropy_poll.c</path>
+              <path>..\..\SDKs\gecko_sdk\util\third_party\mbedtls\library\ctr_drbg.c</path>
+              <path>..\..\SDKs\gecko_sdk\util\third_party\mbedtls\library\hmac_drbg.c</path>
+              <path>..\..\SDKs\gecko_sdk\util\third_party\mbedtls\library\sha256.c</path>
+              <path>..\..\SDKs\gecko_sdk\util\third_party\mbedtls\library\constant_time.c</path>
+              <path>..\..\SDKs\gecko_sdk\util\third_party\mbedtls\library\threading.c</path>
+              <path>..\..\SDKs\gecko_sdk\util\third_party\mbedtls\library\platform.c</path>
+              <path>..\..\SDKs\gecko_sdk\util\third_party\mbedtls\library\platform_util.c</path>
+              <path>..\..\SDKs\gecko_sdk\util\third_party\mbedtls\library\bn_mul.h</path>
+              <path>..\..\SDKs\gecko_sdk\util\third_party\mbedtls\library\bignum_internal.h</path>
+              <path>..\..\SDKs\gecko_sdk\util\third_party\mbedtls\library\cipher_wrap.h</path>
+              <path>..\..\SDKs\gecko_sdk\util\third_party\mbedtls\library\common.h</path>
+              <path>..\..\SDKs\gecko_sdk\util\third_party\mbedtls\library\constant_time_internal.h</path>
+              <path>..\..\SDKs\gecko_sdk\util\third_party\mbedtls\library\constant_time_invasive.h</path>
+              <path>..\..\SDKs\gecko_sdk\util\third_party\mbedtls\library\ecp_internal_alt.h</path>
+              <path>..\..\SDKs\gecko_sdk\util\third_party\mbedtls\library\ecp_invasive.h</path>
+              <path>..\..\SDKs\gecko_sdk\util\third_party\mbedtls\library\entropy_poll.h</path>
+              <path>..\..\SDKs\gecko_sdk\util\third_party\mbedtls\library\md_wrap.h</path>
+              <path>..\..\SDKs\gecko_sdk\util\third_party\mbedtls\library\mps_common.h</path>
+              <path>..\..\SDKs\gecko_sdk\util\third_party\mbedtls\library\mps_error.h</path>
+              <path>..\..\SDKs\gecko_sdk\util\third_party\mbedtls\library\mps_reader.h</path>
+              <path>..\..\SDKs\gecko_sdk\util\third_party\mbedtls\library\mps_trace.h</path>
+              <path>..\..\SDKs\gecko_sdk\util\third_party\mbedtls\library\padlock.h</path>
+              <path>..\..\SDKs\gecko_sdk\util\third_party\mbedtls\library\pk_wrap.h</path>
+              <path>..\..\SDKs\gecko_sdk\util\third_party\mbedtls\library\pkwrite.h</path>
+              <path>..\..\SDKs\gecko_sdk\util\third_party\mbedtls\library\rsa_alt_helpers.h</path>
+              <path>..\..\SDKs\gecko_sdk\util\third_party\mbedtls\library\ssl_debug_helpers.h</path>
+              <path>..\..\SDKs\gecko_sdk\util\third_party\mbedtls\library\ssl_client.h</path>
+              <path>..\..\SDKs\gecko_sdk\util\third_party\mbedtls\library\ssl_misc.h</path>
+              <path>..\..\SDKs\gecko_sdk\util\third_party\mbedtls\library\ssl_tls13_invasive.h</path>
+              <path>..\..\SDKs\gecko_sdk\util\third_party\mbedtls\library\ssl_tls13_keys.h</path>
+              <path>..\..\SDKs\gecko_sdk\util\third_party\mbedtls\library\psa_crypto_client.c</path>
+            </group>
+            <group name="include">
+              <group name="mbedtls">
+                <path>..\..\SDKs\gecko_sdk\util\third_party\mbedtls\include\mbedtls\aes.h</path>
+                <path>..\..\SDKs\gecko_sdk\util\third_party\mbedtls\include\mbedtls\aria.h</path>
+                <path>..\..\SDKs\gecko_sdk\util\third_party\mbedtls\include\mbedtls\asn1.h</path>
+                <path>..\..\SDKs\gecko_sdk\util\third_party\mbedtls\include\mbedtls\asn1write.h</path>
+                <path>..\..\SDKs\gecko_sdk\util\third_party\mbedtls\include\mbedtls\base64.h</path>
+                <path>..\..\SDKs\gecko_sdk\util\third_party\mbedtls\include\mbedtls\bignum.h</path>
+                <path>..\..\SDKs\gecko_sdk\util\third_party\mbedtls\include\mbedtls\build_info.h</path>
+                <path>..\..\SDKs\gecko_sdk\util\third_party\mbedtls\include\mbedtls\camellia.h</path>
+                <path>..\..\SDKs\gecko_sdk\util\third_party\mbedtls\include\mbedtls\ccm.h</path>
+                <path>..\..\SDKs\gecko_sdk\util\third_party\mbedtls\include\mbedtls\chacha20.h</path>
+                <path>..\..\SDKs\gecko_sdk\util\third_party\mbedtls\include\mbedtls\chachapoly.h</path>
+                <path>..\..\SDKs\gecko_sdk\util\third_party\mbedtls\include\mbedtls\check_config.h</path>
+                <path>..\..\SDKs\gecko_sdk\util\third_party\mbedtls\include\mbedtls\cipher.h</path>
+                <path>..\..\SDKs\gecko_sdk\util\third_party\mbedtls\include\mbedtls\cmac.h</path>
+                <path>..\..\SDKs\gecko_sdk\util\third_party\mbedtls\include\mbedtls\compat-2.x.h</path>
+                <path>..\..\SDKs\gecko_sdk\util\third_party\mbedtls\include\mbedtls\config_psa.h</path>
+                <path>..\..\SDKs\gecko_sdk\util\third_party\mbedtls\include\mbedtls\constant_time.h</path>
+                <path>..\..\SDKs\gecko_sdk\util\third_party\mbedtls\include\mbedtls\ctr_drbg.h</path>
+                <path>..\..\SDKs\gecko_sdk\util\third_party\mbedtls\include\mbedtls\debug.h</path>
+                <path>..\..\SDKs\gecko_sdk\util\third_party\mbedtls\include\mbedtls\des.h</path>
+                <path>..\..\SDKs\gecko_sdk\util\third_party\mbedtls\include\mbedtls\dhm.h</path>
+                <path>..\..\SDKs\gecko_sdk\util\third_party\mbedtls\include\mbedtls\ecdh.h</path>
+                <path>..\..\SDKs\gecko_sdk\util\third_party\mbedtls\include\mbedtls\ecdsa.h</path>
+                <path>..\..\SDKs\gecko_sdk\util\third_party\mbedtls\include\mbedtls\ecjpake.h</path>
+                <path>..\..\SDKs\gecko_sdk\util\third_party\mbedtls\include\mbedtls\ecp.h</path>
+                <path>..\..\SDKs\gecko_sdk\util\third_party\mbedtls\include\mbedtls\entropy.h</path>
+                <path>..\..\SDKs\gecko_sdk\util\third_party\mbedtls\include\mbedtls\error.h</path>
+                <path>..\..\SDKs\gecko_sdk\util\third_party\mbedtls\include\mbedtls\gcm.h</path>
+                <path>..\..\SDKs\gecko_sdk\util\third_party\mbedtls\include\mbedtls\hkdf.h</path>
+                <path>..\..\SDKs\gecko_sdk\util\third_party\mbedtls\include\mbedtls\hmac_drbg.h</path>
+                <path>..\..\SDKs\gecko_sdk\util\third_party\mbedtls\include\mbedtls\mbedtls_config.h</path>
+                <path>..\..\SDKs\gecko_sdk\util\third_party\mbedtls\include\mbedtls\md.h</path>
+                <path>..\..\SDKs\gecko_sdk\util\third_party\mbedtls\include\mbedtls\md5.h</path>
+                <path>..\..\SDKs\gecko_sdk\util\third_party\mbedtls\include\mbedtls\memory_buffer_alloc.h</path>
+                <path>..\..\SDKs\gecko_sdk\util\third_party\mbedtls\include\mbedtls\net_sockets.h</path>
+                <path>..\..\SDKs\gecko_sdk\util\third_party\mbedtls\include\mbedtls\nist_kw.h</path>
+                <path>..\..\SDKs\gecko_sdk\util\third_party\mbedtls\include\mbedtls\oid.h</path>
+                <path>..\..\SDKs\gecko_sdk\util\third_party\mbedtls\include\mbedtls\pem.h</path>
+                <path>..\..\SDKs\gecko_sdk\util\third_party\mbedtls\include\mbedtls\pk.h</path>
+                <path>..\..\SDKs\gecko_sdk\util\third_party\mbedtls\include\mbedtls\pkcs12.h</path>
+                <path>..\..\SDKs\gecko_sdk\util\third_party\mbedtls\include\mbedtls\pkcs5.h</path>
+                <path>..\..\SDKs\gecko_sdk\util\third_party\mbedtls\include\mbedtls\platform.h</path>
+                <path>..\..\SDKs\gecko_sdk\util\third_party\mbedtls\include\mbedtls\platform_time.h</path>
+                <path>..\..\SDKs\gecko_sdk\util\third_party\mbedtls\include\mbedtls\platform_util.h</path>
+                <path>..\..\SDKs\gecko_sdk\util\third_party\mbedtls\include\mbedtls\poly1305.h</path>
+                <path>..\..\SDKs\gecko_sdk\util\third_party\mbedtls\include\mbedtls\private_access.h</path>
+                <path>..\..\SDKs\gecko_sdk\util\third_party\mbedtls\include\mbedtls\psa_util.h</path>
+                <path>..\..\SDKs\gecko_sdk\util\third_party\mbedtls\include\mbedtls\ripemd160.h</path>
+                <path>..\..\SDKs\gecko_sdk\util\third_party\mbedtls\include\mbedtls\rsa.h</path>
+                <path>..\..\SDKs\gecko_sdk\util\third_party\mbedtls\include\mbedtls\sha1.h</path>
+                <path>..\..\SDKs\gecko_sdk\util\third_party\mbedtls\include\mbedtls\sha256.h</path>
+                <path>..\..\SDKs\gecko_sdk\util\third_party\mbedtls\include\mbedtls\sha512.h</path>
+                <path>..\..\SDKs\gecko_sdk\util\third_party\mbedtls\include\mbedtls\ssl.h</path>
+                <path>..\..\SDKs\gecko_sdk\util\third_party\mbedtls\include\mbedtls\ssl_cache.h</path>
+                <path>..\..\SDKs\gecko_sdk\util\third_party\mbedtls\include\mbedtls\ssl_ciphersuites.h</path>
+                <path>..\..\SDKs\gecko_sdk\util\third_party\mbedtls\include\mbedtls\ssl_cookie.h</path>
+                <path>..\..\SDKs\gecko_sdk\util\third_party\mbedtls\include\mbedtls\ssl_ticket.h</path>
+                <path>..\..\SDKs\gecko_sdk\util\third_party\mbedtls\include\mbedtls\threading.h</path>
+                <path>..\..\SDKs\gecko_sdk\util\third_party\mbedtls\include\mbedtls\timing.h</path>
+                <path>..\..\SDKs\gecko_sdk\util\third_party\mbedtls\include\mbedtls\version.h</path>
+                <path>..\..\SDKs\gecko_sdk\util\third_party\mbedtls\include\mbedtls\x509.h</path>
+                <path>..\..\SDKs\gecko_sdk\util\third_party\mbedtls\include\mbedtls\x509_crl.h</path>
+                <path>..\..\SDKs\gecko_sdk\util\third_party\mbedtls\include\mbedtls\x509_crt.h</path>
+                <path>..\..\SDKs\gecko_sdk\util\third_party\mbedtls\include\mbedtls\x509_csr.h</path>
+              </group>
+              <group name="psa">
+                <path>..\..\SDKs\gecko_sdk\util\third_party\mbedtls\include\psa\crypto.h</path>
+                <path>..\..\SDKs\gecko_sdk\util\third_party\mbedtls\include\psa\crypto_builtin_composites.h</path>
+                <path>..\..\SDKs\gecko_sdk\util\third_party\mbedtls\include\psa\crypto_builtin_primitives.h</path>
+                <path>..\..\SDKs\gecko_sdk\util\third_party\mbedtls\include\psa\crypto_compat.h</path>
+                <path>..\..\SDKs\gecko_sdk\util\third_party\mbedtls\include\psa\crypto_config.h</path>
+                <path>..\..\SDKs\gecko_sdk\util\third_party\mbedtls\include\psa\crypto_driver_common.h</path>
+                <path>..\..\SDKs\gecko_sdk\util\third_party\mbedtls\include\psa\crypto_driver_contexts_composites.h</path>
+                <path>..\..\SDKs\gecko_sdk\util\third_party\mbedtls\include\psa\crypto_driver_contexts_primitives.h</path>
+                <path>..\..\SDKs\gecko_sdk\util\third_party\mbedtls\include\psa\crypto_extra.h</path>
+                <path>..\..\SDKs\gecko_sdk\util\third_party\mbedtls\include\psa\crypto_platform.h</path>
+                <path>..\..\SDKs\gecko_sdk\util\third_party\mbedtls\include\psa\crypto_se_driver.h</path>
+                <path>..\..\SDKs\gecko_sdk\util\third_party\mbedtls\include\psa\crypto_sizes.h</path>
+                <path>..\..\SDKs\gecko_sdk\util\third_party\mbedtls\include\psa\crypto_struct.h</path>
+                <path>..\..\SDKs\gecko_sdk\util\third_party\mbedtls\include\psa\crypto_types.h</path>
+                <path>..\..\SDKs\gecko_sdk\util\third_party\mbedtls\include\psa\crypto_values.h</path>
+              </group>
+            </group>
+          </group>
+        </group>
+        <group name="silicon_labs">
+          <group name="silabs_core">
+            <group name="memory_manager">
+              <path>..\..\SDKs\gecko_sdk\util\silicon_labs\silabs_core\memory_manager\sl_malloc.c</path>
+              <path>..\..\SDKs\gecko_sdk\util\silicon_labs\silabs_core\memory_manager\sl_malloc.h</path>
+            </group>
+          </group>
+        </group>
+      </group>
+    </group>
+    <path>main.c</path>
+    <path>app.c</path>
+    <path>app_properties.c</path>
+    <path>app.h</path>
+    <path>create_bl_files.bat</path>
+    <path>create_bl_files.sh</path>
+    <path>readme_img0.png</path>
+    <path>readme_img1.png</path>
+    <path>readme_img2.png</path>
+    <path>readme_img3.png</path>
+    <path>readme_img4.png</path>
+    <path>..\..\..\..\..\Applications\Simplicity Studio.app\Contents\Eclipse\developer\sdks\gecko_sdk_suite\v3.2\app\bluetooth\documentation\example\soc_empty\readme.html</path>
+  </files>
+  <SimplicityStudioMetadata>
+    <metadata>eJztfftz47i15r/S5ZvdH/ZOi5bc3en0nZmU24+O7rXbLss9SSqeYkEkJCHmKwTpR6fmf18AfIsECRKHsjW7qVSPJeF8+A5wcPA++PfBYn55fTE/md/+3VzcfjudX5mfv80vbudfFwefDv7x77uDZUyciHiXyAp9eomCu4NP7Nuz85uj2ecv06PrD0ez8/fT2ZfLdx/ZT3cH07uDH+4OFhfm8fW1eX1zdX12czs/W1R/+3x1fHNqfj2+PBPf393dHXy+OX03PXx3zP+uJrs5+yVPdXw4yxP8hf341+ObszTZ6dn58beLW/Pm3Px8/PXUnL07PCzlupV68e36+urmdmFOMwGFtBJoxvTk6vL66uvZ11vz5Pj2+OLqC1P9bME+l5Jdfj47vb1YsLRfz+dfzPP5RaL9j9Qx3SW2I4ealu+tyHqy+bkicb04Nk9u/n59e2WeXMybUctptjMIKDKt8DmI/K0MGPOb4/mFeTH/bF6ywpuzCru9Orm6yHQW8oeVtN9u2T/Xx1kufzk7Pj27yRUJEXHMOGL/BKic2W8/5KZ0QZYhCp+vUbShiyhM6vag9vs5cXD+O41im/ifDGrfG0HoR77lO8bSiXHk+9HGcMjSECb5N2aSxvz4hn+T/zxBb4bIB5RGfoi3pR0UrfzQNULEvjOEvlwcxZG/xh4XFN+F2MGI4vwzXoVHs6f19MgkKMx+naAGxb8iF1Om9T9+rf10tfwntqJqqRG7VoJzz3Jiu156THMubyT1YryRfL+M+B/1nzMVaz80F9ApfiAWNhbEIQzvAi2pUbgNI+VYlUVBwEi4ru8Z3Ib4ZxNRisOoO53jryVE0pTEs4wuQ1BJs1zTCFn3huPUk29QaD+iEBtLn/3VAJdxWjIox0c2DrsToIBIEp1cLuYL44RZaXN5isKJNiS0WXMMo2fDcimhpk0D43QhqQNFGf65WXU7JA+MdWJMcYgi4numz74y6aPfUiSpnI2X8bolGbMGYVe2MC+TeCRqSY1dO3wwbBfx/8iTucS2HSzor3lrtl1bMWVbtlLDK5JxCHVaLTmmpUdmFg1cheIjPo1CjBqSbleky1hatkFDy3Do4fRo+Ud7c3gkhbfikDCrYX0BUz/wPexFRqmHo3EQ+GHdB2mhBCGmWOaHlMFqJVFrCqkET6nQcLLUTuK8lUpZtTZ4uuRPM6Zo2z/WatsNYgXop9l7c+UgujHpJo5s/zGxXV5U9Z+U8g38R9buXeShNTfOFquU1BEfumSmLZXe6orTZqeUtuTfcU8JgjH+eDibvn/XU/DRXca0p8z3R/SgSNDakMAQww0jG3Q89cyNEpt5HedeUcyJ18QzAvSWNUdWU5Q5fFX9GkX70k5ASkPPstUlPcRAoIg0tHGajGhMhw9p2Af2H2a0rB2xBumHz7m5t45G2FjCsTaItHUPWSuizzTCKk6dOhgzzu7AtpZWfzpXEB6/PT/mAx30LPIS40/mhn3nAdtXAe/08/Enm0eySRvXeG7zvz7xf9gweIIfgwkK3UleGPyHH/g/DqHRL4iNuagQ4GPhu3x8K76KwhiLL32RWRfy5Pz62+ztYZ7BAwfPRd41ZMwnu/z3f//22w9dCvByZPOVEJx/BjyZW9bJKUEOG29LdJi+eh1OTphhXOAH7EhUONoPFZhdowivn6XmtAdVIbzQIl7iJz544n73zCEu8cRw/e1UohjP5dXrduH7wTcv9B2HeOv9VuU89iyRzmO67L02J76NL/39N7Db5wB/RhTbxw5B9NhDzjObIu+3TouItXzrxInZUCPce0ube2x2G4ums7A22I733xX8wnp+PyTf2x30Cjn09etywocy67+i0DsO8VkY7rkyF8hbn/geHxojz8ISbQ41NWEmfD+CHgnsZM7/O7dWfNldosAfrm+u/ts8nd/8obTazYVXTGZCrNVeKHjFppkhm9/usy9gk4GzJwsns6zZXrcepsrN7e18TCV2YFeMTkvD6bapX+8Ofvv14IeG7dh0W7NtO1Zzb20nW1BaywM7qMAF39I5QY7zJUTBpqUuNW2R72a5yzFaVI48Of7bDV7NPTaOYyPTvW1XrA6YMqxeQtmCx+HTHnSpZ09RiFKDH8ekdjHCufbp3LNv/IDsdWcjVm+Imw6iv/oL8h2zgRubKyDiRbL62Rfd0kp6HLWSxm0yJ6H1zSMRrxfp4ppuo9+JCy43+5MNtu5/GXOEswuV2JDj7Albe95GbvC/YhLia77VET0HeMw2vxNDO+XHJSRKAMxldrEz8+Um9vimFRthLjDf4NjjdXU2nTl3fBQtsIuYUtaY9jW6K/5MoqvQxuForngH4y/W0tchcs+8KHy+QEvsJCa2t9UilLoNYxp99z08d/nJlWxqFsvU+o//+A/erRLksI7VZp/2wbNdsIFadBaGfkjPbCLd9TzUNcJddDuLyGYzYjEQ2FvLSyZkZ54tcwb7MB278Nc32Cbh4tld+s5+j/jnzLdZmFI/vPRtLBtf6vaZuxgBXH35HK9WOMT2LQ75JrTDfFkgdWf7MjhjQ+ZTvNrfIUBzBypR51Vrcupz77XfFcFc1zcvptg+D9Haxb+D9YoQB8yDXRBPtti6Lw39Fi0XAbKIJ5uJzTSV2IF5iYnk3Fv5Zx5aamxlvAZdbtDjZ9aLJBsd++iv2OTr2CFrT8L99c+D2ZCX0cf2tcP695MNkm3x62qyA2O6CqJis/XcD6Ub/PvirSqLk9J1yX1Q5ARRvMAeZVPbBxI9j+ezdqHNNVrjC+yto41Ej497ML86jiP/gix/B31IpdkfO47/uNfqsIkIG2eNtAU5emc4T1avfslI7+Hyw6nP9JBw35cROz+1d4NdFMpWsfZAh2SX9Kt/+uxxq9rrGmEzqPSgzZ6269aNXt2x4U6GIPO154c4Wd9tqYi9GRvyQ7mtvffeaHLBIP+C+Q16iSb70XHzIxEUHzOnJV8QffWaMCVOmNNy9nknMTs4rLog+uorJVtVnGdbg+JU1F5rkxzj9FnV+M54az+7GKbwu1ILbLXUyCTCT9Gr12Q+/gHInWy4YxQdUzb2HUeFHe1GhT5fiqN77YWDSKzB/bLa9wHKlec8H7NPsv10CD12sXl7c3siorDwSweyxcQ/3F5dXfzP/FbcHrpL/0c8K/sz/+P0gizNBM/8yu9TOZNNA/fXY5RsZHMeOw6fyOy5PYoBs3wLay8uRiVLFOLQkESNV6/C3LKSu7inmEYjTl12ectTblX70C74dZoR2/ZuOk02hxy3y9zV6D67bj/6IkWHQvzfi+BwKro8EO3iQITi4I1myEi5Qkikvj6+4cFC2V+vxB+kJz548JG9P7/CA/IEgQjMgbtOe+/H5Jl5iUSdva4X1utkJ1nGq40dz5vbDg7vh20l3jrZO9rzA5HJ7GTU/dSd3ecK9ttjXfjr9jWyXTR1/u81OnwvFk+ABs3ZWGCAeVXo9B8G7KDW/gfjoP38/dhVBlBLvyOHxlpRemxn9LtRO5mvOdENXhMexyqJY7HXlcPmbQor6HuiTLqMzpcExmn5u7gB9fk5kp9BOj9/1RpkO8o3mAfbxVwVccNzv80qXWKiSTAxP9zfVsKq5tp3ZAdZD5+m08PZHhyZZj2KVjikV6LDL9jDY54e2dmq/n6rkMWSGrFV72TCFTPRkS877a4Pl0dtfP0qsKZ96dvxmA5qJ+uPPO6kRAXdC2c721hpX0fZl7adqBKPGm5thwv0LZ33fmjCGoe4svHLxfF+e1s27bvE4RqfxoGTLnVptBV5mMnLq9NvF2dZlMkQu/4D5lEdBWgR1vHsKe2Kq7EhF34cWsW3buJcD8Tbc8kbYZ8uE4/75sl1PPop/fYnTmwTRcEnw3h8fJwkj2nwajQoNa6TRBPMH9fgKd+k2f1UdtJviC0+x9YkyXdCcRQHaYT7FOPap9FnJmxPLhFxlv6T+dWPyIrg0Jz7t2ZKZ0KSe4pvAtut5PHz3R37wXvz5kfx8o94peRNgCIeYlEknPwf/q+RpvvR2NI6eW0vs4TEDrh5/S4K+vdbxHcH6ftSxTt0+ZuGIrvSz46/lv7GqAZMlmDamCR9b2/NlDUrr6ZNkl+qaR2T8NCeK2Rh01ptQSUPnTXmIt4aE+/UmOKJtcZE6yRN/YeGJyTLP1PHzB/IM5H9wLVlxdWdViWBl/g9aVr+1B7/kR/6lSVKVKaPUvql5+RM27ItlXTYjVWSbVZPStk6LemSd91Mij3qS4s1e9MteZrLfGDNW5Z0+8FRyc8pPVmq0gNkLWn4m0iyX2XviskEqk87SRI1PkIqT1N7LUpBJiKyRMUbTNIUEYpiyv7D31koJXo1Hj22kj3O35MnzyLW39yemSfZq1c0rRtJOPvyT6zemCt3iJW8Z8ljR24Jl93WxJL/VJcSDszGKxQ7kTDAunj+UJfJCCDW2dRhyq7EcnzrntZh8AOH2CDP5qPkjp9rOaROqJlh/iMzb48Ve4N45p6SDBro1VLIMYSaKpmJhIlPKZLLc25MXkOv+gxZeZItN2umP9XwagmjEHmUvyfRIsK75NTSu/FF/11L9Io8zi12+fNy+Pfoc3hpF2PAV1TsaRaXOEI2cyv7WPasY+ULkpg5WJM7bjpZoijpcLe+p0mrWGPr3jepfW++mxxNZk0vPPMHl7lfjiZP7E8hxbBslzlXd304Cbz11nfThu9mDd8dNXz3LvlOakNBkPkV9tcm+6s0p0h/1iyGlqe3iz8nvWWTbrO/OH/NO/1vql9fqX55pTzlgg0ve2/PPQZIiq5USYw/xlmb7KwD4kuKp0281IFLxbpf8RajEtrFvh0npcVx1PjInj8uZiM0IIqcSli5eD/R7TexCxY2oaw7e+4P16JVrxJKSzbVarhorokixJA3pJt/VC27hhwzDfrm2Kxj/uztyeVivjBO+FO/6Z6kYbmUUDNfd5Z0MZ0AxLL4yu9Q8fTl5CHyfD3Ict8NEHWD2GSkH/44QDb6LnwYfpJ5v1z4VMxqjEXy5vIFf3L57PzmaPb5y/ToOscTL0Yv19Oj4MPRbPV+Olu77z5CQ5vIcgN4UNuCx1yZAZu9jILrhxE8sOXG8Jjhsy/WYcZADiIfHpbizibcG5SvCngreLK2ixg2tULCigK+iBl8iP8FDotHsDMcdTru3pirIMYbcNR1YIXwzkYMQscANeGdLZnB609sBA/qsAYwCqhpwdsVm1Zij+KxcM1lvBoNe7ziMCn44IZBj9OjOThG0vn5cFiXwreMwPLgiQYh/JiGYY5hXRyWkrWHHHjK4QjdY+i7Eb8qAw8cwRsXwxSTuTGAR2HL6I6EG2L4ZkZHsK9xHGK6gQtftlHoyZYYh4OKRQ1w1IcxBjYc1PQD+MHNoy1du9UDZT0OlBd3001aGDj6TCMGWdDVg022HQzKX9yNgzJsx7KYGmyNbAfq0vcjx+fhO8V+THnzvbT30aHxFgg/PYX5DSHLtzsroUE2P3nVk3xVViNfM0Ah7XZ3rRCUzdfRWkuFHKM/j5ANjvnWeveSREW4vOFlNO5/SXHS7Z50Fbp1J0omE/ku6XSFVZnkUz8Z7MWdSwlVCcqP+fYUEaeP+srwo0qKMunie1rQapWTyiTq9BNJ1OkpI9RRk8kD3ZU2ivxQtrOjKM2awVphwb4GUmzNcAodCqQbJOLoY5Z9fg6yK+uKcJptIayWc3IkKMs6+aSYbyqaZpyKduSKXTt8KFsuVnHziVRycFZIJX/2EuM0U7FOjg5ZJuRcRV9UEVl2N91KemtDOocFVYHuIfp2ejFjQv30UHOPWyKhQmVuCZhr7OGw23lXBZXW9xtEhpSEwpJ0Jb3KcmtFQGHNs5JeZemxKqC2KFWRUVgZ2k4/pHAV1nUq6UPkrmKvHzWVqX1FIBkKDxAZZMz960ZpNlmRUNx/LmT4kcQ+zoY72DS9koPN0nOX0Usgafl9RHBPTi1ndpoFePvtk160314CafvtI8Pbb5/0vCH2SS8aVR+BtFH1EemvddIyOiRcYtsOFkdU+HUaY+kG4uhtl6XX5AJ35XevdW+L2a5tpGd2+N/tJ4DaUVzZcSipGC/V56B7Xr4txxWlye0j/qfpITZLfzQ/PH3sS7yG5PMg0uZHAKTYXeLQnH54mh32xcoMYbBcz/LM/xmUoRAcmqO5JJGLhmmaXD8joeV0uu0Wed/pPpAgF+cBMIdnHvjO89rvPEkmBwixFSFvrVMAatPbENnEN8SVJi5ZXIFZiu9C7GBEcf5ZLNw9radHJkFh9usE9cqDT0aS1VUjg3tKfuW/mDTAFll1D2+2UZMJH/88XDK73ilWB00+b+z0YS1gK4yiONSCcFedI8QWaSUnvCUfOPGaeEaA3rLeKh3R0VJF1S7WxeEDUCbJNb3sY2JrPe23BzAUY65/UtIjAEOXQhlzEM+2C5NdFyqHaaGVo66OEand+NTWogmzJ8/isgpOvlXYWZdhEIzxx8PZ9P275Mfi81BESmzWIzn3yU/Zp6Foj+4ypsn34s+hON8f0UNaWuLPLhyKWWsh0XPl3mX5VjSNA34M1siv9Bb395Blsa4xvb4/Yj6+6xEeIRZ3TxCGZMOvC46iCp/8I+aIkAPHm2NalguP6SILHHQ9AlG6QdMxQGfvP4wB+346g4fNv4aG5U1BBNqBQ+arCemCMerevxwCi63OCVgv2Px6MmsSowAzswDFFbupUegHz2Z2YQgaP7O3obBZ/5QuOqawZPv7wVaniK+45inPhrWPbNPOyw0wGYu5Ot3TFjCnnoKL2/EBq1IvMvlyvYiKNXI+SjOqQXl46/QnSPTiK8WttoHgqjPdPvAUZxsKpo0D7NnYsxTO+qhkUXKRJQsFMP2scTVYTlpSCKPOVViYnCwSbLoXtmHy2iC62U1OOj1PW0ZF8wNErze/ccBVJtd9ocUJVUBMWXPuzCIUxwpLYW2KQyy1SDedvkEJjAf+AoJS2NZXROLhw4CgHDgo76F7obYJKj9KtBVujU6HGEQDGg/KBgYmQreBoTmgaKIGFKGy8Eb5Waz0s2oNyuRNGtm1kIHD0VQuIXWDqBxfkKAQTS7ZebWsePtWz5Y8v4SBwjWOeDl3HxvohKvWli5arLAZ3g2isqWeobhBnM/2A2X/yqWyOVvQeVgjk6qsKeeLAeUvVfPvRkpOVurgEQhqaSFVkQYVVxNSqiQc3gY5Jj3s4VCbMLcKjs2OyQMPQ6ZYgEW0x+JIdvbNYAyiB5Ifps4xFMunDUOUdhD6/NYdFJzKIR9lMD1NyRaccrGLY0d53SfH9FQ2oFoBeAx2TPlugtriewUqK54SF9VSaQLY4qIIFduYH0BK1Uo+qeqRyqY0Utl++VZkRZSaDy4/uDChzTBKMeAUpJZryt8oNhwnj/MVWVHIN6S8e0ZF3p7rWBnAGkkjWrVIReZwsfSkLVkSh83xhoA4TseQsE24FAuzLUJQG4SoBQ0KiXxbO26Tbl0rbBPsOEcrEyWi3iyL+S+T36AZqHgCIwne3Q8lDTVq41XvcsjkG6N+90Oxnz3kEsvkkdXtrklKK1KKwPQZJO7MLBTo5B+gxxCoagIcEt9mpcLgoHAAaNFnz+otz7f5xVXTv32ZHhnz4xv+TRFpWXI6TREnoPyWo/SMWx0li7FY92CSzqsNouSBekrLvMEgmFrdDkGpt+YhKM2teQhSpTkOAZA0x0FQDc1RFweAVrk5NsuL8Kk0ufNt8pDERhKZWFy6MNJrjvlci029keP4suH+QLBmRyHAog0JbX5dOnpOgyTaNDBOF8X1eTYqTBfnTRGgRNZTDYUzV9MPEJAe5d4gjC1p3L2hcDAMN9ghsStOtAEQdFEki7bQEwVGO4HUeuW3L1jb6HAQFpCi/DArUDsosGC4PWALyDAyJH1e/PMSUZLhdZxD0ESF4vvMqwSSagUQhiWffTr4Cbxcm3GhOIuI3A4/EgHJuI4Kw9cmydsWkGzrmDBcV4h1WdDG0AAKxJY4ERYv+0CyrYPCsBUhXQLfSQLrADKWAMOwZvUWkidIutuIMDw935PtJPRA+VeM+FsavByhWwGPnsJaLbFAe4UmVJgCTY9ggpLdhgRi+sCDfYm3bWHAIFUuw8GoWzxYBMizARSGba+5SrqYwxerkrj36WekXrNSiJDIQm2oY1BvCoHxGBLptqcyEBu64g+y60PqKGQtj4SljsIfI22LNKaMZCEXO45+VVmWtlLWBrH/zw5hcPhtZX0k3LXVoo6VnFzVRXGlcSvVMcQO2NvZ5EkfSWyFBFTffHzxIF0ktrq1waLQtMOldpW1nVzpAaLtSu2NdtvClq28wtCCoV/R2PpngO61q5hfAtKFSO7QaMPwW/W6IGt977m5t2UbeOoY/FYgRMtpfIJ3OJosVksPhPfaEMlC/TJerfiNhz5r9DJIjx9+9K17rL76LYXim2H3j7owPtEu6kAa/ksdQnatugeCRaeyYAC9ULTtJjvGA4UD0kPmYFxCG4yNtKZHh/ollRxPFPu7VLtF8NsaENqFhFm0Pf2gPSwN9TtPfhkaAGP2Xnme2YLyXr+BUapdPZTf0mHjfe0mIYDEGJ3GbLaobX8Cz/fvCQiziPBuQhcp2vC3WeXhjtWBiAuA0n4kTBnm6f3hnyAwTCvUNscUR7umEhw6eGDJvJ/Rese6B0LpJW438KlO42gAZV7fJRGRh1vqA9oaRrUfkM7AtQSkclF5EJ44fUVh62QbHLRuGGI4uAcs4egOqEpQFLdfT++FRb6DFFNyfgUAqNdZjBac1gAhUiARWy98NuRBQDpF06VSLenkXQdPeumhG8Yz3XiwdOt1dUVp8zGUhpzsBTFUB/nt9G7ZQW6vkC4vCg6mUALRNodttAdEiTTqVjdatlA5UDexqjdYdrBRMdEsQqIGQlYVLfGSFHH0KiFbBxyqShqKh82CHRCMgWoUa3cDSbiyEB4KkloOxg3owPFRGWHQOmwZgE+N+o8EyghsfCN9AqkTIEA2D/cwWPxeqw6C+0F7pLl4NiYbaEHV9aihIBTlcZ8cIg9+0wkU8giBTsRP/wZY+spCJ0y60jKQhFg/SNQYmj/NnrXRVYSfSifSVy2U5NlnHl9Z01cXSPf4ebA+xTJIUjcuItnlT/4DX16NXKf02STu+nASeOut76YN380avjtq+O5d8t2vPH/fjh18d/Dp7uDHIPT/ia3o0+Wl+PLNk+t49FP67U93d3cHmygKPhnG4+PjJLlIMGHOk5WMcZ0kmmB+sYCnfJPOsYUYm1YkXxJbfI6tSZLvhOIoDiZ5qJuF+HiJiLP0n8yvfkRWhA0h5/6tmdKYEBQKqMB2K9g/392xH7w3b34U8wgRofcNm5Dzjl4knPwf/q+RpvvR2NL2Z1FGKWtWHhz3tx/+zYvN9R+wzb5aIYfiItHZk5ivUPbLP34tvk4e5su/fRUFbOMVih1evExiTX8/JXx3kAVYn1DHEq+WYWNihcUlm9B6RYYeW5n876gGtn3gK7tQCB2Y/8WMKZ8/8gv3+DGYJH0KYfWwM2P59eCHg8X88vpifjK//bu5uP12Or8yr49v/2L+cnwzP/58cbY4+HTATIrVgCifFXEwU944+WR8o2wgYBx//fbfx8aCuPzhURI9L6KYV8zi9H+okVeecXfwW3NWp5c8gx//zIr57u5Nuoz/093BdHJ4d8C+wZ7l8/6VffXt9vztx7uDPzMNuYpMx1RFlsxDLv6p3kBPxFwgrZdrn0af+Wm37tbKc06fznxeWOy/DDvL7CDPnyVi//8xYLjiFN0iwsHPrOArn3OyWYXk37wZS2tgfY3xGcfWSeLfYWtm5TtsHlZkm3QitXSS1MuIp5ekzmRYcygk+J3btKeK04jgGQhLJJ4lYx0aa/5Jq+Zf8ogX4hvhqcuFXcnHSMhJiFdI0Pz1zGLnQTP3agb8Xdn0HZARc3D89Vjw/Op41gc138sfL7vGkA2jZjdGHtVnjq0VfA7rarw86BJKnko1KfaoP2bFV16xGDGf5H3f9E2jEfOpRgEb0YJ9xObc6cW+sfIpr/KM58iKJ7hHLK9aoNDdZIXFs7bj5ZQ+pDxiHu7T7L25chDdmHQTR7b/6CXBFnfjFGov8uyo4kSM1RHdayVupfnAJkg7UmwzrmLVp73Gs0rxGuW4hpi8xD0WungQNHlbOmnGI/Z9RUjCEWukdgx9rBxSa9bPSDJp+DE9mHGNog37GIeE5y9m7Z+yOaqRzZRqmOrCRjb1KTB2OAeOrVvs8sUiPPKcMl14kk4qpWNzvk3AfsmXiIqKrdd274F/ajew4GJMlq495zG3oHNhQyaHWMl9eH7uCFyTm9sz8yTboaBjFFS+/2EyPRCbyI6RSUN0/xFqAz9wNTbIs51kQ3vcDEbQIJ3pjWWuOXwS1GMUe8pHU0kx7SaPMcoqy0MY7W6KTGSVjKOKDEfXbTtDeA3J1ojETPuhXWRVBBwYL9NaEPOxHETymssOCpFnUxx/HzU7MTIM+XcTYq2Gg+uMIPNx0YsM/9IElzhCNuuDX9MYkFd4sSb0/2Ll9D0folU3WxvIqps/2T5zx/bPltSpGJS1ykgkF0lUzwu0pAriEhCxl/75y/ToWhlDRkecCOiJ0uz6ItYVxkGyAb9cT4+C1IlXLZNvEud7+0kxGqUyMQrVjISb0Qzc7B/7MU4i+sMTbsLtx7d1H1C5ctMYPxC1Wyjz4Wi2ej+drd13H9P+bHB5ZTGIpOAAlVxgm8hyA3jKOSww2eTpNWiuCSow1ZUZEI+OQbdAhqfsh9FYnDNoWNJW8oYeMN8UFZhq+Ozn7/VAEy5jg9NOr7/Cc06BgQnTfFYBSjeFhSXLV7LS8GPAfEvIwJRdxMCpFRJWfWMYcz0DcAVC/K9xiKfAsITxKE4Oj+HkcOSOQTVBhaW6CmK8GYFsjgtLdx1Y4RjDnxwXmi4Zw6tlsPBkzTHGwQUwLGEyG8MUUlRgqjYahWsKC0vWYS58BLIZLDxZ0xrDhZWQgSljfuoQj0G5QB6FMo9YNx7tDH0c6uPYSAV8HOI0GpF4Ag5NfKwZXgkZmnL2jDU44wwYlrBLx+hPUlRYqoHljVGyGSww2XCMpZ8UFZzqOE6tAIYnTMnaQ85IZVxGh6UejjL5DMeYfIa+K56UGoNvCRqYdDSGO0tRwamK813j8M2hwUmPVMDjlDArh7H4mqNRDvEY/VwZGpY0HcWp0TGc2lgDypGGk+lZ9DFMuAwNTDr01mMQTmFhyYrzdSOwzXFh6T6Ms/7zMMr6D0c1/WCMNaAyNCzpR9sfw3ozWHiybAIzxuC9DA1B2k3PmYNRLQOOclYHiGgj8KiHdZSTKyRUSVIPjsBjZQw5u0Y8q8eZtdqFj8h3iYJ7TPjxsLJGRUq1UhruHqTPZ/XJN5MZnmsSOqG3vrnU8JyLyIh9ci6khuec3Evvm3MhpZGzQ1RWULcyzoR0NOYX8vtrnEl156zuL7bbKw212mtiiZ1nIlPNWGZGRUrbinrmXEjpWlHfjDMhbSvqrXEmNaYVRb7vWBtEVLoMAEOUFVH66LxqEeWss8Iq5JWrqWe/rtNdtmtthnhNenj0QvnU39Rgeo5wZLWhSaiX633hYdPS9yPH5/F+hwydqgFChnrlKkp3Wyg4G1VRo440pgtBARmqciUCUU+NiVGTHuiiq3GQeNxCtNZkU0YZyKp8hbpUmZ2NcouWHEajtERsbcu3FWaUDaVUkYaos0EsKtIglhOgkKqscLYaTgECas16pEooGqxCTHFkqp0SbqBTFQfxaEO6ipPLxXwxpJc44fFEB4+yhl332aqF5JVwvj1FHBVLFboanHi+pFKH0BptJHClh78GEiohaPGJvmevHQ0iUxUHKBliWShUWN+QFkwBoMeGxwCy3HfDmJSEtVi4QWwybR7+OIhGRXpfRqbJe1RD/I2I2PSy07o89lv3aCrRM3liO5vVVcT3aWJXEO+004re6fypIv4ShiorGhEm5WVNKuGgbE9J8sygCuF9sqaUtaoppSqntlQI74vHY8PfoffvS+GUhlspjAOoxXXqrL5Ub6MkWziEJjjdZZ7tcKNgFDMwSIJKV8cU+Q26MNYdsRKMXwYGSdCBJOiMQNB7UNk/VCSYge3KzcMMlrai/9JpdzfXVB756KkRD7hRQrIs4KCbJiTLEh50A4Wk6YxDU7QsKI4Z2Gsa46Yh4F54lJuyUC/pTCIf6pYQdOs/D4sX4giFaxyZNGJM9Mk1AIJxZYil1wf0qdbwwJiK20X6BDMYOF4UiBjtyexVTLqy9qM8JMn1z2ZeJYSRrFqbWx0P1qr1CQ67etcQuRGGWAMOcHsDKLK+55930K26QfzCJ0yCWN2VscT5yZJEbp9cF6esbEVc1ezYRtBrWrwDq6mEj31Z+6lQUbekilhmUzUsXRdSDbMrlo8hKRaIsEQ3yDHpYa9JjwLZCqp2t1HFDkLygCKF7fQ2vi2g++RmqlY8sERS11PDGqNFAFIsEGENTI9jA9grcubJZYyX9eLphZDSOwIKRZ0I5edyqxC6hprCBaFvYUpNJF4V1ORWB9snv1IuYOXmkJZDdgK/CjFOHelxq4O9pqaaP8b0ws0159GjReQyxRH+Moq2MRQPVfGRhrg+D0KuAgfMklkbD6QAx7MABGYKWNtVPO2Ougrco/lvU2yC2isHXbSnIYWQX88qowDWjgapbZhX5JJjGzvo+WXdccJBvXEm6bOGWUjruowESZzl+8B6eRROqA6lLaB9aoppmSpbfKp+2gQL6X05G4RdO3wYdDJIvJP5gs0nIdDddoSGRpJamGkhuDeGmVLutMqKrtwmC8FX5HmVr9SPVZxY7aZNUpqlq8i49x2bF27dLrFtBz8ipXsS9TeCHLIcXku2a+s+t2MTGvTpo1uqnLFJnw/u9hhFqRm8CFgjso2UilHFGTXyhUyPbsNtVCAR3JXL62U7jZouXYUXhrY1Ff+kklqDIg40MPtMVDt/c0kiFw0thS0EfTYWCS1H4RqnnE2BoM/GIZ4Wl0xen0ngO89rlSVGOZkShD6fEFsR8tZ6VVUB0eekGqNCTqh/vAqpV+ntP3OvojuvFq5hWPaZKEA79h2Vx1lamnEGsKvOZOV7kXoUALnmHMf0UBj6j+aHp4/9zVEQMWRY+lWTgLKckWN+BCFYwYIiGLtLHJrTD0+zQwCKW2ijGdV2CDf+jLrCLZJt/mXJoXe33UAcEOufeVlyaOaBy8t9QN6F4IvdFWcjb6VxJWQwNlbh1oYodBuCXDJRLEQG1hJHULmgU82z3zWcxizFTXSkYB7bOZcEB0d2ImZ/vatSw3VXDUBX0Vs7/hzDWKoERKvkulQNhiatZ8WQd9U61o14xzBC5K5iT+FaUiXnktTwrJVDIlSyHhAGoam4Q6XlpkphhzrRQVIEU7yXrXINrJZ5WVSDhOITkdXsez//KMt4oDPblh1OQ+mSZSXznlcp61mqPa9WybPv02n1TJVeHavk2fNFsXqWag9yVfLs+9hWQ6aqr/hU8+3/Qk89a6XHbSrZ9ny4pjHLYS2oKjicgNLDM5Wcez4q09BDKT0KUe2eej74UM80OcLUM9tCSDfjgd1EXXg4kSHNCqBRKd4QqWTb4zbIiwSjTQfDChujXCm+I1pIaI5xeuaZimgPL3pmmwvp9ev9csW6BSw66X55ZiJ6/Xq/PFMJzX69X56ZiH6/3jNf3PswXHO/3i/bVEKvW+2XZSqh2a32y7PvyU1pt9ov20JItzfrly+AKSneL65k2+Mu8WjhiSxGNlLZ5m84Vy3Gmb6HPY0ARfyq3hLbkUNNGgeBH6pjSRCT678QBxf48lZGDlkWdnCIVE/LJ+VqlAvJqOtqJGSNtpz67Rx0KuK7Hgl4+FGVdWgdPbYyAlIjoGgHddGUy04OnGif1JMUnMl0Dv3g2dyg0Ob7CioHXxXLLT1/2pQDSKVnGcJTLgEDME3XrpBKvPNeTKvAcEyxpXDAZQjTFBiAaZaJ5SKlGx89uG5DA7KlG4Vh9CCyKfJL+KL+Rz+72jOc684u/RfAALXJ2puJHMhektMsoUK0ZMsdgWMJFYIja2BjkCzBQvQzGzQdgWUZFobl7P2HcXiWgGGYvp/OxmFaAgZguh6lDa1B2xC/s8/GpA/IiVUOzvR1nFXsUXsX7eiUCVvlUOLtYFDj62TKIJ6WHd7xF3oVwTVKqEAzqHSMxlHT3GApN+MDTv8SUOW4B/0KewscnnZ6lGMs4gU8EHWKs4MYpo0D7NnYs5SedOqjQEsmcNOdJJKIy9cjwMg3QkM3VOTRgE2ovSivZBJsRmu2LbmNrtgG0c2u1MryGl0pvalrL53gprLt+SCMFC5zweiU5bXXc97GbnH4MK5UgNk5zGb80fovUO6N8PDUVxhFcag1fm4nX85g5O4XVIWWTEbpfsHIN0KP5/34SVi+HQBc/F05jaeQ4j0MTWV639m4G+LCISaWoR/5lu+kSrym2WWVmfLpG3nNVQGLqYQ0Iyh/XM1Ax/jUVHg9hjfSJn6IWKEN2cEPEXFMrUADPcNJNBoFZ9FtBUJJI2OcRYbIZLVu1wlQd6VwBlROIpPXJ5Jca0nelTV50AsF/9zCqxlOn6Ziz9HCbGiv0EBGfWDXwmfI4E23z8lclW5Ps3T6PqYqL0yG1bscMz0MJmyUUV5k0oYx/ng4m75/B1YmBeTwoikwjAbMlyioR3cZ973bLS8jgTa8eIS4UUV6iUL5/oge4BqTQBteKELcqCK9yDkkYuNH5NyDlUsGOLxoMgSjhvc6BnuSkuR3k3W9PV6FR7OBVdEE9bSePg2Ck9cvV9OkAbbISuVuy3a3zKQNQc3ICRrNuINmJYPaxG7tBMWRv8b9h9ZbMKw0RbmF2MGIgvi1DDKrmSMeazLLYIJ6VnWqp7FF1OjM5VW38sCJ10S78gL01vK9dGVuaEc9foNnU3FRVXHE/gmQyabrDwPG4kmZGVWlS+1fns3OfECj+pxKQTgx2O6FGSXlZdAASzF5AYIT3kIF4lorBhjzkkEDlnAy0QVn3QQ9gl3AEh7MFWYYW/IflQdQer2x3VJ4VRdVy2JoI2vDNBTyhDl/1prLQDPR0uzljSgi8FYTEQAziYjRhApuCAxWv+abyL6aaZzumn37j7VRf9A+ORy+AF+Pwc+KevjCPyOaLi3rLf4XOFJDYkmydVrO2ShEjKq0biR+PS41gF2tIfNcHb/vhceGemAgUtfTpDhLb5TktIo/w+lT8OX8gap/CIWq6KsLT97PASltSDRsP8Q48v1oM+ge8fBwG3y3dxmZyGYDzYhQcXyo/YXsYp8iZZzvGstwNALqMUiG42FxkkOPWiOOHjX7mX0mlrlGUWR3vy3eSk+KpUfRmVko0GO2DaFHKECPIZi5ycE0SeKQ+DarDYatybAZCY4eTDm2AuqRpc+epcduC0GPDr+THjCjJjTSdHWNQIPJCUUjZN13zHNlnOryWlTyq72+F+GngXwaQMaMOqURJbfoI1g9mjZetSy+1jXODu7VETRttdYah5FqxIHulQeXVx1njF55GD0pFmCvPIzZNsQovfIwanIw+F55IMNmpNF6ZX2W0GVZ7lOHsdtCAO+VB7q6RiA9cmnjZz59IKkqAMAQYWgRNSFo0XEcLS4VcQ0iaxS0LKPKGWRyWmUwMO9cUDfzNFYtWRKHRC2PP3ZQqcNAjWU1zLTvLkUjlY6Dtm0sdN/KaB4HD6LSAKJFqjOifBuZXoHlh4/ol2thBsMX2R3tc8FwMXuWkRWFfAfHu3fQc9vlxXrJpwVhOE5RCXW0vdnvkZQ180LDJ3CsRCZPAkG1UFlioyw3piVr3RE5O785mv3ty/RI15jnxzdA59fyUpQfV6sXON+8zHUxGBljGwlge5VBBpRGPDqzLrUSzt40LcCdjCwMYc+dDJ+J7XwXwxTZtq+dZfoYIm2+TlUR1OhSBQ7vnUPfaY933UZkG+DVLphV+Uo7sy1ds95rW1a33FsHmm0c1EeYI909VA7DJAnTGyfxVU2fX5+nj+pXbuEfNRfXS+VxbfJqSO87N/PPmkOKtKszANrPcqeUO22wXfnUNlOkl9gKl5RP8mz0bo1rewxFD6dHyz/am8O+AyFZhSVKmenz2Mp1l4gJQy1xMhoBX+J8XcpCBEeHLSkayM/WtZRSmZBRQ9tJETUrNESZirDukZktg9GhUwZ5zV5zp8bas0lz99tirLtqzxJjHaBMRfg1dSdPs/fmykF0Y9JNHNn+o/pdnzH6Fl5OdUqwVlnHV2/vddm88ctoS34c3eO+Ap/yQrWp3D4bajNrrH1rc5+W/QDXJjrPXtckog1h072AFeWgt1oslxJq2lT96nEN4nRxrb2A51lObA+9hLo98+yhTGeTWCJKLNNF0UYhxpc4/VuqECMvXYMVkpFqafDPMtwhK4XKxM3V9MNY5DNsQAWeMYUu9BrkWHThiroRFow23x118NMIFi5HHpk8VNG3owMqIVYLHR4lErb8m3FHJQ5X9nJsMAXYxDJCnoVhy70ZdUTSUGUuRwYjv0I0GsHVSGDHpA1V6C3QcPSJE+GQeGvgUm+GHZM2WKnLocHoE49lEfhOshIOWvIt0GPTh6qBDngwNVjTCskTbPE3YY5GGKrAZbhgxD3fk8cz60E0wwEj9q8YMVvzuJ3Bdz2t4GAqsI45Yr0zsYAnRDLcUYlDWXQbNpwCyXNIwMXeBDoeZbAClwHDUX9w+XFy4rUcbO1DuAoHShPWILYBx6EKZghNoGCURYB4HiAEtowlsGPShirvFmgw+pwOSDnnQC8bfA2x0kqCMpgRWjr6DqUREOBgZw0XwmqkoGCEPcovM4SxFQGV7BbgGEThSrYBFIjwBjskdk2Q5tiEB0STD3Yh6GU4gLSgarmMBUnPxa4fyk9l9WVYwEGSbL9c1JfjwIj+ChRBK7uCCEWVB2ME64CqaOAUwUqzhghE9QFbYK6njAVMD6oct/H25khEVkLbx6OSy34aF9948OdQ5aRDW021PFJaq5yUspHmbKAhj49u75y1v9LZyWHou5uNNMzHEAW6XHIQPUJtD2J2Mxn0xuUWBWxplEUqrEsgC2Ctw6OEoUnHlr+7qkDEHvCS6vaKuPw4cycBV/8085KsvdgdTqGQ16sIviEeyI9Sd9dFAQBBxAx8x9Fmk6Po+Y0oNO1wKQ951e07SghaVDbMCWlyqUDoHcTfoNn7D8OZFPJ61cOny4g/90hcrFFH2zBapKJNiJFNPI2KqkBokclCIg/nUkYAoSJWDPT55DB6Ptgz3Vh+GbPbB+fyAF2BKfauPaTDpw4ENpIbTGoLRLPJt74FrdDWhz323OZ5AOpNjgdK8wFR0vI4WG+aBZ720DTT2USO/GKy0gB1GwmAmm65baPAjZOGU9pC0RxJa7qIEoAekYB2PRffzaWCoU1HvIOqxyaH0CbDxxUtkXSU2BQY2nSiEFkazaoCoTc4QbbjW/K3AbuHJQWAHpF7zZZUAtAk8hiSSKNySgBaREKKuCfn+00BDnssdm8TagDSmwRRx7TxMl7rU2uE0iZnOYR5eT1WBYY2HZdQ+buMSmQyBG0qDJg/76fdrzdjAdG7x8+aJlXF0XMHrPEkj9tnJjF8BtcEtcML+AMuBGrvN7SULOqzgZeVZapG/hkB7tsRBMAnRYEgRL0pAKEUBYjQwL6xidXAXrKR2hJR/EH+YLgyrwIHglSyTq1PKseBIBUThwezWvkAxCpYAOQs9h/HgWiHZSQIYhZAPaYgEHQ2iP1/dgjAqYQERoxNrXucxmmnlmGBkMPdIbF70MODwmO3EUx2ofWp5TgQpPgmsD6lFAWCkAg//XY2eQKgVcECISee9WBDPQhyZSwYcqX9Hgh+VTgIitm2oT67EhIAMTFL1WeVw4BQAhhA22ADaHsD0EemIAB0xEkJbT4ZCgwhCK+Qw4BQ+meA7gFcQQkIhNaAdcA6pQFrgc100nMe+pQKIAhaw9bXa6SGrbE3UlpDDJPXYMPkzb0tf4lFmU+GAkEoP4iiz6oMBUCt9GoEyPC4jgdBUh7aUJ1YrwiHrWTeQ7B5D0VH3Fowl/FqhUMTOY4PMGyXgALQ9XBkUt+6x31uO8loboFB0OPvQt0/AlArgABo+QSgBaQgAHQCDODvUxAIOgP2MWtsBmxlSshYdDqDIJThAJEC8Fo5DASl7JydPqsSEiAxoNlyDQ6SojgTCEcxg4Og6DvP06NDCKMrIUEQC8kDirB4CJAC9EF1PAiSFEHVbQkJgFhImNu2px8AlqArUBDUIGbZIdgcm24QwDZehgJDiJ9Bh6CU4sCQeg/RWxY4EKQoQMNLQWDomBayNgCdUQUKiprYdaAxiSDWJZsQoYj6/j2BKsQcC4hcRPg0BoZcgQVArriboc2tAgVBjbgwvHIcAFJdz2Yqs+r1hGYnraf3h3/S55ShABEyrRDA05aR4IgBtMUyEhgxCrD2W0Ya9SZ8psfWaTI2KIU4SZYcqhteHIyGUWBA7GImp/z4+ZiIeOLBZJ/q9YsFRwksPG02o3FJRB6AaVdh4Wgne/kgVAsoSHp6C+sVepCHThLM5MWRwXdIGljWEEcgK164ptANrB1+PDWAG1w7PJwaDDzUmHKXGOdIcOT0lxdL/IBXGFNUitOqAuFYQQMkSb4DmWWOBEhOBI6DYZdDwdHrGfqrhR1k2K8U8gE5MRC7AmpvwioNeYiXEocwp2o6aKlyEaJJnkkyv9zxYnYrSLoz6yIPrZVeBW6xBH7DKNnbbb3bUtbbKClhVLkYFTi9O0E5Uqt59ifWw0Rf+l0z2ddbu/+IND8SGIT+P7EVGVmCbbW373gEzdGaMpj0924UNtrwAxxGRBJ2qQS4lVSBYZM1lBk2VG/N+WG+WbN0TP49nSxR1ILZmLpnDrSNdFPiDny+hMZjEbjrw0ngrVvAaymVkafKyNOeyDNl5FlP5CNl5KOeyO+Ukd/1QJ5sItcpofI0n4yTT8ZxEDC3Jp7zoMaCuPwTiZ7/1+xwITKeMEs3Tvjg3ouocWY5JKDYsPEDdnhz4u6RGmts3bNBjX1vimV04+FoMuNNxFiyrjry/Whj2L4VuwxD5GTgJ8Qf6TKob5nYDViHX6FZUwk/iWGAfY2izc8N7eRHo5KijzTd9BDeMvJBktPBkrPBkkeDJd/1lCxM4d2EWwEz28i3fKdkCiggvJNcRpMn9mc7djr+4z9JW0SDvbSJ8Q49m2IZp/iBWJgZvujbL3jXfnZ+czT7/GV6lMf0HJABN/5kTSIZPPAOCFGKwyaXPgTM8ZuavrLeKRzxmrrCTpR6nYIBLdc0Qta94TgDMfPXbZc++2sosaycloyU4/OIHDAo3Ph1kE4uF/MF88dMv+HGWZttNUayHQ3YEC+9Dq/Y9NniZH0yDpOnqHy+CEUffd0KT8HFDRpdLNbchXexhZMxiUciXUjs2uGDYbuI/0cTyyW27WBRpGuHLBmqDQinr6WejyqwuG7ARaWrYGplZGbRwIUyM+LTiHXcQ/Fqz4KzkrNs8a67Qw+nR8s/2pvDIz2iFvuVuQVxpMENfI8NCMV8OT3Gn75UlDbtHWbFeiJM8ZC+uX+Ow2qna4UMEjKP1g1lQ6AGycTSP5On6CGajhvEUCSfZu/NlYPoxqSbOLL9R+HBhCHUf4LTIPAfWQeYrUFpexSJLfPznZnv0ssiROw79i9xTO5QE18PCFgaWg5pG52wBGP88XA2ff9uDPRHdxnTMYC/P6IHyPKwNiQw8Co8miX/Pq2nT2PwpsRm3a9zD4ntxGviGQF6y/qA9PgTaJk34Y9TSklO4jN36mbFGYhx56i5RUOmNH3W1AFmumx26VgbRLTHk5nDpc80wmBjN+pgHPA7GyP67rQtpdHB+MAOgjlL7KBnCWsXWaF/yp9yJHyWdpevShaLLB+OZufvp7Mvl+8+9gFYXJjH19fm9c3V9dnN7fxs0VP489Xxzan59fjyTKyKik1F9sv//lfsR//1+eb03eHh9Dj5NAj55uyXBuDjw6P+mH9heH89vjlLkU/Pzo+/XdyaN+fm5+Ovp+aMUdWAW3y7vr66uV2Y0wwRAmwoOZWamR6+G6NmZoMwT64ur6++nn29NU+Ob48vrr4wkzxbsM99cC4/n53eXiwY2Nfz+RfzfH6xpbsT/VdpJpGdzPp5SB7Xi2Pz5Obv17dX5snFfCDRMkgL53IswiGcWfneHM8vzIv5Z/OS2fycNffbq5Ori8zQKjn2NTQB/e2W/XN9nKnxl7Pj07ObpsIv9XeoVZt09nSe7MIoLXryblV4xL8xj2jMj2/4N/nPEzRiLgGlEetwh+UhGSGgOPLX2Evmkey7EDsYUZx/zsZARyZBYfZrIwPea18Fac3xD3ObcSi+ncTWJO/ZRa354vu2ZBMriCsVzAYcEX566zaN5EchsNoisAoe3r1tXBMdJ3vHR5GJlqRCgvqraDWUg0O8ez5MayOQpEn/s7BCEkQVAn/I99Zz8+Ep+S7dhFirgcz4EIghdHDLUk2yh3pNNoyKkglBiWIUxk2TpxF42ChC4Bx61JKHPOazeWt+qRLwXRKZq5B5azadEY8OvBARj58YtXDwkubAOIRRRF7AEFhDxCGK8CUKRD/wMvpbJo8BZ6PQrnruP/1pR/k/PUkY/Od/Tqe74fCIQo94azpBjvNC1ZBTEEeoX5pEgG3kRcSq9qXIobsmgkKcPCJBX4oKT+GS72IrtNqrk+/qFNhobIIfA6aPKx9VNCaanF9/m709rGStPpwqQ8oUb0ozmVvWySlBDusnK1mrt8jBWZ+cMLALfgyqknPT/tgYOS8i7pTXz1tlvgvFxXraIl7iJ75pxlc1zxx+pVUY39vpcK8wmNKF7wffvNB3WJ+1fhEG5+mwce4xCi9F4sS38aX/YrVw+xzgz2wiZx87BNFjDznPlNAXobLgxwytEyembNj4UtUx95JbHizRwtpgO34x6/yF+Uc/TLuHLQb9OikNp8X89PqvrMc8DvFZGL4MhwvkrU98j69ZIM+qDmabVo+6CTSPpOspJnP+37m1qg2i/3B9c/Xf5un85g+6E18tXlcPbARDbI0Bvk4vfpZPsGYvYRmMwc3t7Rwq736Frz2zSpbkJqzyJukSynbW6QE0P6gODsU63HI9PQo+HM1W76eztdu4CdOcrYvusbBRrtDaks0q+atCkotDAviC0CgHz5i9/avzw9u3a+ttsQRSY2UUtAYSltnIMMpvaYAt+hNfOZmIP+ucOzGazjwN13Pj0+hlFO1PmlGcJBvAwpApOZol1O1okuwC2+IhEDHnmKy9eFKa/vAHVbZ1KwFupU4STcRzV360waHD1HyZ+pZeXWuRWbls1M3K462DvXW0+amp49pF8fM7Wn0qoJz+/1eBgnvi9wXcJVizfWIfcsi3jyTavGV18lJtN+0BOwynL5xFQit2UGjjAHs29qzn4d3q69HKY37cri3F9xufDGvgzV26DlbfKvoxu+aTf/Pmxz8/uQ4XSc5U8WWPSbIMwtB8HvGLffXt9vwtG8v8uQDKxkb5FnBsTVyfTcuYBjiKg4mNVyh2ogWOIrGsd4mIs/SfzK9sTr0iODTn/q2ZokzYaE5kmd4qfV5Y7L8/8YCf6QjMGJ9wbF2nbPSoblvQ9i3wdF4icznbySfUEev1UfvF8617ihMrtLJ9dStMFnXTYD65WbCvsv0IW9qcMy+mds95RPvK3xnPRv7JfjrBVKacgjEd/HCwmF9eX8xP5rd/Nxe3307nV6VTUAefDv59d9BmDncHn+5Ymjs2b0AP2F5EvnX/C39QkHULlH/9if/DE/D/sbYeEJbKvr/wk1ui2Q+fsj+2bvxlX/+Q/cHPll8Fdbnm2Uf642/JPwzl4DRplvvF+zdWTwkFPrejrFr+8evBb/8Xs7AO5w==</metadata>
+  </SimplicityStudioMetadata>
+</iarProjectConnection>
